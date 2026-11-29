@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:44:54.676735+00:00",
+  "updated_at": "2026-11-29T07:23:23.202282+00:00",
   "article_count": 250,
   "feeds": {
     "全部": "https://www.theatlantic.com/feed/all/",
@@ -11,6 +11,54 @@
   },
   "errors": [],
   "articles": [
+    {
+      "title": "How Trump Is Shifting America’s Alliances",
+      "link": "https://www.theatlantic.com/national/2026/11/trump-allies-washington-week/689600/",
+      "author": "",
+      "published": "2026-11-28T16:23:01+00:00",
+      "category": "全部",
+      "summary": "Anne Applebaum joined for a special edition of Washington Week With The Atlantic to discuss how the president’s actions may be distancing the country from its democratic allies."
+    },
+    {
+      "title": "This Winter’s Forecast Could Get Very Weird",
+      "link": "https://www.theatlantic.com/science/2026/11/christmas-weather-el-nino-polar-vortex/689554/",
+      "author": "",
+      "published": "2026-11-28T14:00:00+00:00",
+      "category": "精选",
+      "summary": "El Niño and the polar vortex are caught in a tug-of-war."
+    },
+    {
+      "title": "The Familiar Strangeness of Home",
+      "link": "https://www.theatlantic.com/newsletters/2026/11/familiar-strangeness-family-home-nostalgia/689592/",
+      "author": "",
+      "published": "2026-11-28T13:00:00+00:00",
+      "category": "精选",
+      "summary": "The complicated nostalgia of reconnecting with our former self"
+    },
+    {
+      "title": "Maybe She’s Born With It. Maybe It’s Aura Farming.",
+      "link": "https://www.theatlantic.com/culture/2026/11/aura-farming-modern-cool/689472/",
+      "author": "",
+      "published": "2026-11-28T13:00:00+00:00",
+      "category": "精选",
+      "summary": "Online, charisma is something that can be optimized—and lost."
+    },
+    {
+      "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
+      "link": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/",
+      "author": "",
+      "published": "2026-11-28T12:00:00+00:00",
+      "category": "精选",
+      "summary": "Conservative advocacy groups are turning to an 1866 statute to say that scholarships and other efforts to help minority groups are no longer legal."
+    },
+    {
+      "title": "The Houthis Are the Future of Warfare",
+      "link": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/",
+      "author": "",
+      "published": "2026-11-28T12:00:00+00:00",
+      "category": "精选",
+      "summary": "The fate of the Saudis holds lessons for the U.S."
+    },
     {
       "title": "Jared Kushner’s Strategic Pixie Dust",
       "link": "https://www.theatlantic.com/ideas/2026/11/kushner-ukraine/689599/",
@@ -80,7 +128,7 @@
       "link": "https://www.theatlantic.com/podcasts/2026/11/measles-maha-and-future-disease-america/689567/",
       "author": "",
       "published": "2026-11-26T11:00:00+00:00",
-      "category": "全部",
+      "category": "精选",
       "summary": "How RFK Jr.’s uneasy coalition is fracturing"
     },
     {
@@ -88,7 +136,7 @@
       "link": "https://www.theatlantic.com/ideas/2026/11/scandinavia-inclusion-dynamism-welfare-sweden/689556/",
       "author": "",
       "published": "2026-11-26T11:00:00+00:00",
-      "category": "全部",
+      "category": "精选",
       "summary": "America needs a new model."
     },
     {
@@ -96,7 +144,7 @@
       "link": "https://www.theatlantic.com/culture/2026/11/melania-series-elizabeth-holmes-documentary/689588/",
       "author": "",
       "published": "2026-11-25T19:28:00+00:00",
-      "category": "全部",
+      "category": "精选",
       "summary": "On the heels of Nathan Fielder’s Elizabeth Holmes project, another documentary proves the impossibility of getting inside its subject’s head."
     },
     {
@@ -112,7 +160,7 @@
       "link": "https://www.theatlantic.com/podcasts/2026/11/david-frum-show-meghan-cox-gurdon-1970s-childhood/689584/",
       "author": "",
       "published": "2026-11-25T18:00:00+00:00",
-      "category": "全部",
+      "category": "精选",
       "summary": "Meghan Cox Gurdon on growing up in the 1970s"
     },
     {
@@ -1962,54 +2010,6 @@
       "published": "2026-11-06T14:00:00+00:00",
       "category": "精选",
       "summary": "With the return of a lost Don DeLillo novel and the arrival of Nick Paumgarten’s memoir, the sport at last has a worthy canon."
-    },
-    {
-      "title": "What If the Apocalypse Is Already Here?",
-      "link": "https://www.theatlantic.com/books/2026/11/end-of-everything-by-m-john-harrison-book-review/689319/",
-      "author": "",
-      "published": "2026-11-06T13:00:00+00:00",
-      "category": "精选",
-      "summary": "A new novel inverts the dystopian formula, resonating with the modern feeling of slow-rolling collapse."
-    },
-    {
-      "title": "The School Apps Are Out of Control",
-      "link": "https://www.theatlantic.com/family/2026/11/school-apps-communication-broken/689312/",
-      "author": "",
-      "published": "2026-11-06T12:30:00+00:00",
-      "category": "精选",
-      "summary": "But they’re not the only thing that’s broken about communication with parents."
-    },
-    {
-      "title": "The Pope Confronts One of His Toughest Political Challenges",
-      "link": "https://www.theatlantic.com/ideas/2026/11/pope-leo-south-america-right-wing/689316/",
-      "author": "",
-      "published": "2026-11-06T12:00:00+00:00",
-      "category": "精选",
-      "summary": "Leo’s upcoming trip to South America is an early test of how he will handle the rise of right-wing populists."
-    },
-    {
-      "title": "In Front of Their Noses",
-      "link": "https://www.theatlantic.com/ideas/2026/11/democrats-midterms-trump-maga/689315/",
-      "author": "",
-      "published": "2026-11-06T12:00:00+00:00",
-      "category": "精选",
-      "summary": "Why did so many highly intelligent people refuse to believe that a self-destructive administration would actually self-destruct?"
-    },
-    {
-      "title": "Prediction Markets Are Calling It Early",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/prediction-markets-election-outcomes-polymarket-kalshi/689322/",
-      "author": "",
-      "published": "2026-11-06T00:04:00+00:00",
-      "category": "全部",
-      "summary": "This week, Polymarket and Kalshi hoped to prove they could be taken seriously. Did they?"
-    },
-    {
-      "title": "The Speaker Who Gave the House Away",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/mike-johnson-house-speaker-trump/689317/",
-      "author": "",
-      "published": "2026-11-05T23:49:00+00:00",
-      "category": "全部",
-      "summary": "His legacy will be the abdication of the legislative branch’s power."
     }
   ]
 }
