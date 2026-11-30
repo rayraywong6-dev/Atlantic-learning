@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:23:23.202282+00:00",
+  "updated_at": "2026-11-30T08:16:52.018823+00:00",
   "article_count": 250,
   "feeds": {
     "全部": "https://www.theatlantic.com/feed/all/",
@@ -11,6 +11,46 @@
   },
   "errors": [],
   "articles": [
+    {
+      "title": "Fort",
+      "link": "https://www.theatlantic.com/books/2026/11/poem-leila-greening-fort/689583/",
+      "author": "",
+      "published": "2026-11-29T15:00:00+00:00",
+      "category": "精选",
+      "summary": "A poem"
+    },
+    {
+      "title": "Change-Up",
+      "link": "https://www.theatlantic.com/magazine/2027/01/chad-harbach-the-brightness-novel/689414/",
+      "author": "",
+      "published": "2026-11-29T15:00:00+00:00",
+      "category": "精选",
+      "summary": "In his second novel, Chad Harbach shifts his focus from college baseball to the women of Westish College."
+    },
+    {
+      "title": "Why Have Kids?",
+      "link": "https://www.theatlantic.com/podcasts/2026/11/why-have-kids/689548/",
+      "author": "",
+      "published": "2026-11-29T14:00:00+00:00",
+      "category": "精选",
+      "summary": "The philosopher Anastasia Berg argues that declining fertility rates indicate a failure to believe in the future."
+    },
+    {
+      "title": "The Tragedy of Prediction Markets",
+      "link": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/",
+      "author": "",
+      "published": "2026-11-29T12:00:00+00:00",
+      "category": "精选",
+      "summary": "Economists expected the wisdom of crowds to be accurate—and to make the world a better place. They were only half right."
+    },
+    {
+      "title": "Donald Trump, Foreign-Policy Intellectual",
+      "link": "https://www.theatlantic.com/ideas/2026/11/maga-foreign-policy-isolationism/689432/",
+      "author": "",
+      "published": "2026-11-29T12:00:00+00:00",
+      "category": "精选",
+      "summary": "His likeliest heirs would turn “America First” nationalism into something more enduring."
+    },
     {
       "title": "How Trump Is Shifting America’s Alliances",
       "link": "https://www.theatlantic.com/national/2026/11/trump-allies-washington-week/689600/",
@@ -120,7 +160,7 @@
       "link": "https://www.theatlantic.com/family/2026/11/ai-claude-family-dinner/689550/",
       "author": "",
       "published": "2026-11-26T13:00:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "In one important way, AI has transformed my family’s life."
     },
     {
@@ -128,7 +168,7 @@
       "link": "https://www.theatlantic.com/podcasts/2026/11/measles-maha-and-future-disease-america/689567/",
       "author": "",
       "published": "2026-11-26T11:00:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "How RFK Jr.’s uneasy coalition is fracturing"
     },
     {
@@ -136,7 +176,7 @@
       "link": "https://www.theatlantic.com/ideas/2026/11/scandinavia-inclusion-dynamism-welfare-sweden/689556/",
       "author": "",
       "published": "2026-11-26T11:00:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "America needs a new model."
     },
     {
@@ -160,7 +200,7 @@
       "link": "https://www.theatlantic.com/podcasts/2026/11/david-frum-show-meghan-cox-gurdon-1970s-childhood/689584/",
       "author": "",
       "published": "2026-11-25T18:00:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "Meghan Cox Gurdon on growing up in the 1970s"
     },
     {
@@ -1970,46 +2010,6 @@
       "published": "2026-11-06T18:00:00+00:00",
       "category": "精选",
       "summary": "And are tech leaders self-aware enough to make any changes?"
-    },
-    {
-      "title": "The Epstein Election and the End of MAGA",
-      "link": "https://www.theatlantic.com/politics/2026/11/epstein-midterm-election-end-maga/689303/",
-      "author": "",
-      "published": "2026-11-06T16:31:46+00:00",
-      "category": "精选",
-      "summary": "The issue once motivated Trump voters. This week, it helped doom Republicans."
-    },
-    {
-      "title": "The Waters Off California Are Unrecognizable",
-      "link": "https://www.theatlantic.com/science/2026/11/el-nino-california-fish/689310/",
-      "author": "",
-      "published": "2026-11-06T15:33:33+00:00",
-      "category": "全部",
-      "summary": "El Niño is driving whole tropical ecosystems north."
-    },
-    {
-      "title": "LeBron James, Philadelphian",
-      "link": "https://www.theatlantic.com/ideas/2026/11/lebron-james-sixers-philadelphia/689324/",
-      "author": "",
-      "published": "2026-11-06T14:58:22+00:00",
-      "category": "精选",
-      "summary": "Can the superstar chase away the city’s demons?"
-    },
-    {
-      "title": "Photos of the Week: Mountain Castle, Fire Festival, Cat Wedding",
-      "link": "https://www.theatlantic.com/photography/2026/11/photos-of-the-week-mountain-castle-fire-festival-cat-wedding/689313/",
-      "author": "",
-      "published": "2026-11-06T14:00:00+00:00",
-      "category": "精选",
-      "summary": "Early Christmas decorations in England, midterm elections in the United States, continued protests in Western Europe, a volcanic eruption in the Philippines, and much more"
-    },
-    {
-      "title": "Hockey Finally Has the Great Books It Deserves",
-      "link": "https://www.theatlantic.com/magazine/2026/12/don-delillo-nick-paumgarten-hockey-literature/689021/",
-      "author": "",
-      "published": "2026-11-06T14:00:00+00:00",
-      "category": "精选",
-      "summary": "With the return of a lost Don DeLillo novel and the arrival of Nick Paumgarten’s memoir, the sport at last has a worthy canon."
     }
   ]
 }
