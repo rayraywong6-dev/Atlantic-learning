@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:16:52.018823+00:00",
+  "updated_at": "2026-12-01T16:01:38.495327+00:00",
   "article_count": 250,
   "feeds": {
     "全部": "https://www.theatlantic.com/feed/all/",
@@ -11,6 +11,142 @@
   },
   "errors": [],
   "articles": [
+    {
+      "title": "2026 Space Telescope Advent Calendar",
+      "link": "https://www.theatlantic.com/photography/2026/12/2026-space-telescope-advent-calendar/689604/",
+      "author": "",
+      "published": "2026-12-01T14:46:05+00:00",
+      "category": "精选",
+      "summary": "Welcome to the 19th annual Space Telescope Advent Calendar, featuring awe-inspiring images from both NASA’s Hubble Space Telescope and its James Webb Space Telescope. Every day until December 25, this page will present a new image of our universe."
+    },
+    {
+      "title": "Congress Is Trying to Turn America Into Texas",
+      "link": "https://www.theatlantic.com/ideas/2026/12/baaja-permitting-reform-bureaucracy/689609/",
+      "author": "",
+      "published": "2026-12-01T14:30:00+00:00",
+      "category": "精选",
+      "summary": "And that’s a good thing for environmentalists."
+    },
+    {
+      "title": "What ‘Mindfulness’ Misses",
+      "link": "https://www.theatlantic.com/ideas/2026/12/meditation-mindfulness-wellness-problem/689525/",
+      "author": "",
+      "published": "2026-12-01T14:00:00+00:00",
+      "category": "精选",
+      "summary": "Go ahead, let your mind wander."
+    },
+    {
+      "title": "The Peace Corps’ Latest Mission? Push AI.",
+      "link": "https://www.theatlantic.com/politics/2026/12/peace-corps-tech-ai/689605/",
+      "author": "",
+      "published": "2026-12-01T13:00:00+00:00",
+      "category": "精选",
+      "summary": "The Trump administration wants volunteers to become global ambassadors for American tech."
+    },
+    {
+      "title": "Pitchfork Still Matters",
+      "link": "https://www.theatlantic.com/magazine/2027/01/pitchfork-music-criticism/689410/",
+      "author": "",
+      "published": "2026-12-01T13:00:00+00:00",
+      "category": "精选",
+      "summary": "Why music lovers can’t resist its purple praise and red-hot pans"
+    },
+    {
+      "title": "The Return of the Living Blob",
+      "link": "https://www.theatlantic.com/international/2026/12/blob-foreign-policy-establishment/689607/",
+      "author": "",
+      "published": "2026-12-01T12:00:00+00:00",
+      "category": "国际",
+      "summary": "Once upon a time, a hawkish foreign-policy consensus supposedly swallowed Washington. Can such a thing ever really die?"
+    },
+    {
+      "title": "How the Law Broke America",
+      "link": "https://www.theatlantic.com/ideas/2026/12/legal-process-bureaucracy-government/689590/",
+      "author": "",
+      "published": "2026-12-01T12:00:00+00:00",
+      "category": "全部",
+      "summary": "Across the entire government, legal processes have made getting anything done extremely difficult."
+    },
+    {
+      "title": "A Symbol of Trumpian Impunity",
+      "link": "https://www.theatlantic.com/newsletters/2026/11/jensen-huang-return-trump-impunity/689608/",
+      "author": "",
+      "published": "2026-11-30T22:25:00+00:00",
+      "category": "精选",
+      "summary": "The president has ramped up his no-consequences ethos in recent weeks. Is this the decadence of an era that will soon come to an end?"
+    },
+    {
+      "title": "John Legend Helps Revive a Classic Story",
+      "link": "https://www.theatlantic.com/podcasts/2026/11/ra-john-legend/689529/",
+      "author": "",
+      "published": "2026-11-30T16:33:16+00:00",
+      "category": "精选",
+      "summary": "“I wanted the songs to feel like they would be hits in their era.”"
+    },
+    {
+      "title": "The Hottest Thing a Single Person Can Do",
+      "link": "https://www.theatlantic.com/family/2026/11/book-dating-events-apps/689576/",
+      "author": "",
+      "published": "2026-11-30T15:00:00+00:00",
+      "category": "精选",
+      "summary": "Read."
+    },
+    {
+      "title": "The Fish Parasite That Tried to Kill Me",
+      "link": "https://www.theatlantic.com/health/2026/11/salmon-worm-parasite-allergic-reaction/689585/",
+      "author": "",
+      "published": "2026-11-30T14:42:25+00:00",
+      "category": "精选",
+      "summary": "A complex of environmental changes has helped a particular roundworm thrive."
+    },
+    {
+      "title": "I Took My 9-Year-Old to See Emmett Till’s Casket",
+      "link": "https://www.theatlantic.com/culture/2026/11/history-museums-smithsonian-nmaahc/689591/",
+      "author": "",
+      "published": "2026-11-30T14:00:00+00:00",
+      "category": "精选",
+      "summary": "The whitewashing of history affirms the value of museums—especially for children."
+    },
+    {
+      "title": "What the Race Realists Get Wrong",
+      "link": "https://www.theatlantic.com/ideas/2026/11/race-realism-genetics-iq/689597/",
+      "author": "",
+      "published": "2026-11-30T13:00:00+00:00",
+      "category": "精选",
+      "summary": "A rising group of intellectuals and firebrands are using the latest advances in genetics to argue that social inequality is encoded in our DNA."
+    },
+    {
+      "title": "The False Romance of Living Alone",
+      "link": "https://www.theatlantic.com/family/2026/11/living-alone-romanticizing/689582/",
+      "author": "",
+      "published": "2026-11-30T12:00:00+00:00",
+      "category": "精选",
+      "summary": "Life without roommates isn’t as glamorous as some make it seem."
+    },
+    {
+      "title": "The Best Way to Stop Corruption",
+      "link": "https://www.theatlantic.com/ideas/2026/11/corruption-solution-civil-recovery/689581/",
+      "author": "",
+      "published": "2026-11-30T12:00:00+00:00",
+      "category": "精选",
+      "summary": "Get the money back."
+    },
+    {
+      "title": "Social Media and a Violent Genre of Hip-Hop Are Driving an Epidemic of Murders",
+      "link": "https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/",
+      "author": "",
+      "published": "2026-11-30T12:00:00+00:00",
+      "category": "精选",
+      "summary": "Dozens of rappers have been killed in feuds stoked by their music."
+    },
+    {
+      "title": "Beltway Elegy",
+      "link": "https://www.theatlantic.com/politics/2026/11/jd-vance-2028-president/689506/",
+      "author": "",
+      "published": "2026-11-30T11:00:00+00:00",
+      "category": "精选",
+      "summary": "J. D. Vance navigates his next political identity."
+    },
     {
       "title": "Fort",
       "link": "https://www.theatlantic.com/books/2026/11/poem-leila-greening-fort/689583/",
@@ -64,7 +200,7 @@
       "link": "https://www.theatlantic.com/science/2026/11/christmas-weather-el-nino-polar-vortex/689554/",
       "author": "",
       "published": "2026-11-28T14:00:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "El Niño and the polar vortex are caught in a tug-of-war."
     },
     {
@@ -72,7 +208,7 @@
       "link": "https://www.theatlantic.com/newsletters/2026/11/familiar-strangeness-family-home-nostalgia/689592/",
       "author": "",
       "published": "2026-11-28T13:00:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "The complicated nostalgia of reconnecting with our former self"
     },
     {
@@ -1874,142 +2010,6 @@
       "published": "2026-11-08T15:00:00+00:00",
       "category": "全部",
       "summary": "The peculiar shape of these hand warmers, captured in a WPA watercolor, reveals their history and purpose."
-    },
-    {
-      "title": "Can Beauty Make Us Good?",
-      "link": "https://www.theatlantic.com/podcasts/2026/11/can-beauty-make-us-good/689302/",
-      "author": "",
-      "published": "2026-11-08T14:00:00+00:00",
-      "category": "精选",
-      "summary": "For more than three decades, the critic Elaine Scarry has been arguing on behalf of the beautiful—as a worthwhile subject for study, and as a force capable of making us more just."
-    },
-    {
-      "title": "The Secret Ingredient to Mac and Cheese",
-      "link": "https://www.theatlantic.com/magazine/2026/12/mac-and-cheese-ingredient/689019/",
-      "author": "",
-      "published": "2026-11-08T14:00:00+00:00",
-      "category": "全部",
-      "summary": "Everyone has their own way of making it—but no one has ever done it quite like my Aunt Louise."
-    },
-    {
-      "title": "An ‘America First’ Approach to Famine",
-      "link": "https://www.theatlantic.com/health/2026/11/famine-somalia-trump-aid/689295/",
-      "author": "",
-      "published": "2026-11-08T13:00:00+00:00",
-      "category": "全部",
-      "summary": "Somalia is experiencing a hunger emergency. For the first time in decades, the U.S. isn’t doing anything to stop it."
-    },
-    {
-      "title": "When Writers Lose Faith in Free Speech",
-      "link": "https://www.theatlantic.com/ideas/2026/11/philip-roth-political-novelists/689337/",
-      "author": "",
-      "published": "2026-11-08T12:00:00+00:00",
-      "category": "精选",
-      "summary": "Writers have to maintain an inner distance from external demands, including the demands of politics."
-    },
-    {
-      "title": "What Comes After the Midterms",
-      "link": "https://www.theatlantic.com/national/2026/11/what-comes-after-midterms-washington-week/689342/",
-      "author": "",
-      "published": "2026-11-07T16:01:19+00:00",
-      "category": "全部",
-      "summary": "Panelists on Washington Week With The Atlantic joined to discuss what President Trump may do in the remaining two years of his presidency—and how Democrats in Congress could respond."
-    },
-    {
-      "title": "Memories of the Train",
-      "link": "https://www.theatlantic.com/magazine/2026/12/siqi-liu-memories-of-the-train/689026/",
-      "author": "",
-      "published": "2026-11-07T14:00:00+00:00",
-      "category": "全部",
-      "summary": "A short story"
-    },
-    {
-      "title": "Mike Johnson Will Tend To Your Lawn Now",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/mike-johnson-not-running-minority-leader/689341/",
-      "author": "",
-      "published": "2026-11-07T13:00:00+00:00",
-      "category": "精选",
-      "summary": "This job will require actual work."
-    },
-    {
-      "title": "Americans Are Spending Less Time With Friends",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/less-socializing-friends-families/689335/",
-      "author": "",
-      "published": "2026-11-07T13:00:00+00:00",
-      "category": "精选",
-      "summary": "And more time with their families"
-    },
-    {
-      "title": "What Happened to JetBlue?",
-      "link": "https://www.theatlantic.com/ideas/2026/11/airlines-bankruptcy-profit-jetblue/689332/",
-      "author": "",
-      "published": "2026-11-07T12:00:00+00:00",
-      "category": "精选",
-      "summary": "The carrier is more than $8.4 billion in debt, but it won’t cut its snacks."
-    },
-    {
-      "title": "ICE After the Blowout",
-      "link": "https://www.theatlantic.com/politics/2026/11/ice-midterms-deportations-dhs/689329/",
-      "author": "",
-      "published": "2026-11-07T12:00:00+00:00",
-      "category": "精选",
-      "summary": "The midterms were a backlash to Trump’s immigration policies. But ICE has billions more to spend."
-    },
-    {
-      "title": "A Chief of Staff Who ‘Will Crack Skulls’",
-      "link": "https://www.theatlantic.com/politics/2026/11/stephen-miller-susie-wiles-white-house/689331/",
-      "author": "",
-      "published": "2026-11-07T03:10:00+00:00",
-      "category": "精选",
-      "summary": "The president has no interest in being reined in. His new chief of staff is perfect for him."
-    },
-    {
-      "title": "A Preposterous, Overpriced, Beautiful Disaster of a Car",
-      "link": "https://www.theatlantic.com/technology/2026/11/rip-cybertruck/689340/",
-      "author": "",
-      "published": "2026-11-06T23:16:00+00:00",
-      "category": "科技",
-      "summary": "There will never be another vehicle like the Cybertruck."
-    },
-    {
-      "title": "Harmeet Dhillon’s Tenure of Destruction",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/harmeet-dhillons-doj-resigned/689339/",
-      "author": "",
-      "published": "2026-11-06T21:23:00+00:00",
-      "category": "精选",
-      "summary": "The head of the department’s Civil Rights Division has resigned, leaving a trail of damage behind her—just as she intended."
-    },
-    {
-      "title": "A Monster of His Time",
-      "link": "https://www.theatlantic.com/culture/2026/11/russell-brand-sexual-assault-guilty/689330/",
-      "author": "",
-      "published": "2026-11-06T21:18:00+00:00",
-      "category": "精选",
-      "summary": "Russell Brand’s sexual transgressions were never hidden. They’re what made him so popular."
-    },
-    {
-      "title": "Trump Doubles Down With Miller",
-      "link": "https://www.theatlantic.com/ideas/2026/11/trump-stephen-miller/689334/",
-      "author": "",
-      "published": "2026-11-06T20:47:35+00:00",
-      "category": "精选",
-      "summary": "The president responded to rejection at the polls by naming his longtime aide as his new chief of staff."
-    },
-    {
-      "title": "The Education a STEM Major Needs",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/books-briefing-great-books-teach-students/689327/",
-      "author": "",
-      "published": "2026-11-06T19:10:00+00:00",
-      "category": "精选",
-      "summary": "“Great Books” courses won’t teach students the meaning of life—but they can help them think about it."
-    },
-    {
-      "title": "Breaking Down Tech’s Brutal Election",
-      "link": "https://www.theatlantic.com/podcasts/2026/11/breaking-down-techs-brutal-election/689325/",
-      "author": "",
-      "published": "2026-11-06T18:00:00+00:00",
-      "category": "精选",
-      "summary": "And are tech leaders self-aware enough to make any changes?"
     }
   ]
 }
