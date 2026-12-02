@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:01:38.495327+00:00",
+  "updated_at": "2026-12-02T21:36:29.894844+00:00",
   "article_count": 250,
   "feeds": {
     "全部": "https://www.theatlantic.com/feed/all/",
@@ -12,12 +12,140 @@
   "errors": [],
   "articles": [
     {
+      "title": "Love and Self-Love",
+      "link": "https://www.theatlantic.com/magazine/archive/1860/03/love-and-self-love/306502/",
+      "author": "",
+      "published": "Thu, 01 Mar 1860 12:00:00 -045602",
+      "category": "精选",
+      "summary": "A short story"
+    },
+    {
+      "title": "The Global Reverberations of Jensen Huang’s Mistakes",
+      "link": "https://www.theatlantic.com/technology/2026/12/china-us-ai-divorce/689623/",
+      "author": "",
+      "published": "2026-12-02T19:08:50+00:00",
+      "category": "科技",
+      "summary": "Silicon Valley’s relationship with China has been unraveling for years. Now it’s finally severed."
+    },
+    {
+      "title": "How Trump Got So Rich, So Fast",
+      "link": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-dan-alexander-trump-wealth/689621/",
+      "author": "",
+      "published": "2026-12-02T18:00:00+00:00",
+      "category": "精选",
+      "summary": "Dan Alexander on how the president, his family, and his friends are profiting during Trump’s presidency"
+    },
+    {
+      "title": "Photos: Southern California Flooding",
+      "link": "https://www.theatlantic.com/photography/2026/12/photos-southern-california-flooding/689620/",
+      "author": "",
+      "published": "2026-12-02T17:56:16+00:00",
+      "category": "精选",
+      "summary": "Heavy rains, high winds, and unusually high tides have been battering Southern California for more than a week. El Niño–fueled weather systems have caused widespread damage along the coastline and threaten mud flows across recent burn areas."
+    },
+    {
+      "title": "How Trump Made Buying American Weapons a Bad Deal",
+      "link": "https://www.theatlantic.com/international/2026/12/usa-maga-europe-weapon-sales/689622/",
+      "author": "",
+      "published": "2026-12-02T16:38:24+00:00",
+      "category": "国际",
+      "summary": "The independent Europe that MAGA wanted may no longer be a customer for American arms."
+    },
+    {
+      "title": "A Dense Stellar Nursery",
+      "link": "https://www.theatlantic.com/photography/2026/12/day-2-2026-space-telescope-advent-calendar-dense-stellar-nursery/689614/",
+      "author": "",
+      "published": "2026-12-02T15:49:06+00:00",
+      "category": "精选",
+      "summary": "Day 2 of the 2026 Space Telescope Advent Calendar"
+    },
+    {
+      "title": "California Is in a Perpetual State of Disaster",
+      "link": "https://www.theatlantic.com/science/2026/12/california-flooding/689618/",
+      "author": "",
+      "published": "2026-12-02T14:55:56+00:00",
+      "category": "精选",
+      "summary": "Fires. Mudslides. Floods. Earthquakes. The state can’t catch a break."
+    },
+    {
+      "title": "Why Behind-the-Scenes Footage Is Taking Over Your Social Feeds",
+      "link": "https://www.theatlantic.com/technology/2026/12/behind-the-scenes-ai-proof/689602/",
+      "author": "",
+      "published": "2026-12-02T14:00:00+00:00",
+      "category": "科技",
+      "summary": "B-roll is becoming big business."
+    },
+    {
+      "title": "Drowning in Pantone’s Color of the Year",
+      "link": "https://www.theatlantic.com/ideas/2026/12/aqua-splash-2026-color/689616/",
+      "author": "",
+      "published": "2026-12-02T13:00:00+00:00",
+      "category": "精选",
+      "summary": "“Aqua Splash” has the potential to end this infernal tradition at long last."
+    },
+    {
+      "title": "Who Are You When You’re Alone?",
+      "link": "https://www.theatlantic.com/books/2026/12/self-portrait-objects-of-desire-celia-paul-memoirs-solitude/689611/",
+      "author": "",
+      "published": "2026-12-02T13:00:00+00:00",
+      "category": "精选",
+      "summary": "The painter Celia Paul is a mother and has had romantic partners. Yet she has prioritized solitude for decades."
+    },
+    {
+      "title": "The Lapsed New Atheist",
+      "link": "https://www.theatlantic.com/culture/2026/12/alex-oconnor-youtube/689613/",
+      "author": "",
+      "published": "2026-12-02T12:30:00+00:00",
+      "category": "精选",
+      "summary": "Alex O’Connor, a British YouTuber and podcaster, used to be a brash skeptic. Now he’s asking sincere-sounding questions—and gaining a lot more followers."
+    },
+    {
+      "title": "The Weird Thing About San Francisco’s Hottest Start-Ups",
+      "link": "https://www.theatlantic.com/technology/2026/12/fake-start-ups/689603/",
+      "author": "",
+      "published": "2026-12-02T12:00:00+00:00",
+      "category": "科技",
+      "summary": "The AI industry is investing big in fiction."
+    },
+    {
+      "title": "Trump’s Obsession With Renaming AI",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/trumps-name-change-obsession-super-intelligence/689617/",
+      "author": "",
+      "published": "2026-12-01T23:12:00+00:00",
+      "category": "精选",
+      "summary": "His commitment to calling it super intelligence won’t change the trajectory of the technology."
+    },
+    {
+      "title": "The Problem Netanyahu’s Departure Won’t Solve",
+      "link": "https://www.theatlantic.com/ideas/2026/12/israel-government-eisenkot-netanyahu/689615/",
+      "author": "",
+      "published": "2026-12-01T20:42:00+00:00",
+      "category": "精选",
+      "summary": "Israel’s new government will have to break some of its promises."
+    },
+    {
+      "title": "Stop Whining, Emo Nazi",
+      "link": "https://www.theatlantic.com/ideas/2026/12/emo-nazi-fuentes-incel/689610/",
+      "author": "",
+      "published": "2026-12-01T19:16:03+00:00",
+      "category": "精选",
+      "summary": "The white supremacists who feel unloved"
+    },
+    {
+      "title": "How Congress Can Check the Courts",
+      "link": "https://www.theatlantic.com/podcasts/2026/12/how-congress-can-check-the-courts/689560/",
+      "author": "",
+      "published": "2026-12-01T16:00:00+00:00",
+      "category": "精选",
+      "summary": "The Supreme Court is not the final say."
+    },
+    {
       "title": "2026 Space Telescope Advent Calendar",
       "link": "https://www.theatlantic.com/photography/2026/12/2026-space-telescope-advent-calendar/689604/",
       "author": "",
       "published": "2026-12-01T14:46:05+00:00",
       "category": "精选",
-      "summary": "Welcome to the 19th annual Space Telescope Advent Calendar, featuring awe-inspiring images from both NASA’s Hubble Space Telescope and its James Webb Space Telescope. Every day until December 25, this page will present a new image of our universe."
+      "summary": "Welcome to the 19th annual Space Telescope Advent Calendar, featuring awe-inspiring images from both NASA’s Hubble Space Telescope and its James Webb Space Telescope. Every day until December 25, this page will present a new image of our universe. Updated at 10:48 a.m. ET on December 2, 2026."
     },
     {
       "title": "Congress Is Trying to Turn America Into Texas",
@@ -36,19 +164,19 @@
       "summary": "Go ahead, let your mind wander."
     },
     {
-      "title": "The Peace Corps’ Latest Mission? Push AI.",
+      "title": "The Trump Administration Has a New Mission for the Peace Corps",
       "link": "https://www.theatlantic.com/politics/2026/12/peace-corps-tech-ai/689605/",
       "author": "",
       "published": "2026-12-01T13:00:00+00:00",
       "category": "精选",
-      "summary": "The Trump administration wants volunteers to become global ambassadors for American tech."
+      "summary": "It wants volunteers to become global ambassadors for American tech."
     },
     {
       "title": "Pitchfork Still Matters",
       "link": "https://www.theatlantic.com/magazine/2027/01/pitchfork-music-criticism/689410/",
       "author": "",
       "published": "2026-12-01T13:00:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "Why music lovers can’t resist its purple praise and red-hot pans"
     },
     {
@@ -72,7 +200,7 @@
       "link": "https://www.theatlantic.com/newsletters/2026/11/jensen-huang-return-trump-impunity/689608/",
       "author": "",
       "published": "2026-11-30T22:25:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "The president has ramped up his no-consequences ethos in recent weeks. Is this the decadence of an era that will soon come to an end?"
     },
     {
@@ -80,7 +208,7 @@
       "link": "https://www.theatlantic.com/podcasts/2026/11/ra-john-legend/689529/",
       "author": "",
       "published": "2026-11-30T16:33:16+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "“I wanted the songs to feel like they would be hits in their era.”"
     },
     {
@@ -132,12 +260,12 @@
       "summary": "Get the money back."
     },
     {
-      "title": "Social Media and a Violent Genre of Hip-Hop Are Driving an Epidemic of Murders",
+      "title": "The Drill Rap Murders",
       "link": "https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/",
       "author": "",
       "published": "2026-11-30T12:00:00+00:00",
       "category": "精选",
-      "summary": "Dozens of rappers have been killed in feuds stoked by their music."
+      "summary": "A violent genre of hip-hop, fueled by social media, is driving an epidemic of killing."
     },
     {
       "title": "Beltway Elegy",
@@ -1882,134 +2010,6 @@
       "published": "2026-11-09T20:44:30+00:00",
       "category": "全部",
       "summary": "Hindus, Buddhists, Jains, Sikhs, and others around the world are celebrating the five-day festival of Diwali. Observers offer prayers and use fireworks, lanterns, and colorful lights to celebrate the triumph of light over darkness, good over evil, and knowledge over ignorance."
-    },
-    {
-      "title": "Pete Hegseth Lashes Out",
-      "link": "https://www.theatlantic.com/ideas/2026/11/hegseth-war-college-curriculum/689351/",
-      "author": "",
-      "published": "2026-11-09T20:32:00+00:00",
-      "category": "精选",
-      "summary": "The defense secretary wants military educators to pursue politics, not war."
-    },
-    {
-      "title": "How to Talk to Your Child About the Cybertruck’s Demise",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/goodbye-cyber-truck/689352/",
-      "author": "",
-      "published": "2026-11-09T20:05:00+00:00",
-      "category": "精选",
-      "summary": "Don’t tell them that it will be sent to a farm upstate. They know it can’t handle the terrain there."
-    },
-    {
-      "title": "An Electoral Mess in Mississippi",
-      "link": "https://www.theatlantic.com/politics/2026/11/mississippi-voters-senate-election-experian/689345/",
-      "author": "",
-      "published": "2026-11-09T19:22:18+00:00",
-      "category": "全部",
-      "summary": "Tens of thousands of voters in the state were shifted to “inactive” status."
-    },
-    {
-      "title": "How to Be an Ethical Russophile",
-      "link": "https://www.theatlantic.com/books/2026/11/ethical-russophile-russia-carrere-kolkhoz/688945/",
-      "author": "",
-      "published": "2026-11-09T19:00:00+00:00",
-      "category": "全部",
-      "summary": "In his new memoir, Emmanuel Carrère wonders if he can both oppose the war in Ukraine and love Russia."
-    },
-    {
-      "title": "How Ugly Metro Sweaters Became Chic",
-      "link": "https://www.theatlantic.com/culture/2026/11/metro-fashion-is-cool-now/689323/",
-      "author": "",
-      "published": "2026-11-09T18:01:00+00:00",
-      "category": "精选",
-      "summary": "Public-transit fashion is having a moment."
-    },
-    {
-      "title": "The Used-Battery Gold Rush Is Coming",
-      "link": "https://www.theatlantic.com/science/2026/11/electric-vehicle-battery-reuse/689326/",
-      "author": "",
-      "published": "2026-11-09T14:30:00+00:00",
-      "category": "精选",
-      "summary": "If it can power an electric vehicle, why not a data center?"
-    },
-    {
-      "title": "The Collapse of America’s Most Consequential Institution",
-      "link": "https://www.theatlantic.com/ideas/2026/11/justice-department-collapse-trump/689306/",
-      "author": "",
-      "published": "2026-11-09T14:00:00+00:00",
-      "category": "全部",
-      "summary": "Without a functional Department of Justice, no one can ensure that Americans will be treated equally under the law."
-    },
-    {
-      "title": "The Atlantic ’s December Cover: Sarah Zhang Reports on “The Geo-Located Generation”",
-      "link": "https://www.theatlantic.com/press-releases/2026/11/atlantics-december-cover-the-geo-located-generation/689333/",
-      "author": "",
-      "published": "2026-11-09T13:29:17+00:00",
-      "category": "精选",
-      "summary": "In The Atlantic ’s December cover story, “ The Geo-Located Generation ,” staff writer Sarah Zhang explores how constant surveillance is stunting children and making parents paranoid. Parents today can functionally track their children 24/7 from the moment they’re born through adulthood, starting with products such as the Snoo Smart Bassinet and Apple’s AirTags sewn into toddler backpacks and moving to apps such as Find My Friends and Life 360. Zhang examines how this is affecting kids, and namely their resilience and independence––but also how it’s affecting their parents. Although one of the primary developmental tasks of adolescence is achieving a measure of independence, this metaphorical umbilical cord can limit that development. Zhang writes that “as parents, we are supposed to undergo our own transformation as our children grow, relinquishing the knowledge and control we once held … And here, we parents might be failing ourselves.” She reports on seemingly extreme but all-too-common anecdotes of just how far perpetual tracking has gone: WhatsApp groups for parents of students on the same college-dorm floor, who text if they notice their child is late for class; adult children whose parents continue to track their location well into their 20s; and teens whose parents show up unannounced at their last-known location on Life360, when they don’t recognize the address. And the tracking is extensive: Zhang reports that three-quarters of parents with teenagers ages 14 to 17 had access to their kids’ location data, according to one study. She writes: “Even among college students, one-third were being tracked by their parents, according to another study, conducted in 2021 by Michaeline Jensen, a psychologist at the University of North Carolina at Greensboro. Five years later, Jensen says, that number is even higher: More than half of college students are being tracked, per her unpublished data.” In Zhang’s reporting, there is the sense that the world has become more dangerous and too many risks lurk out there, and thus the need for parents tracking their children. Zhang writes: “This is not borne out in the statistics: In just about every way, teenagers are living safer lives than ever. They are not only less likely to be victims of violence than in the 1990s, when crime peaked; they are also less likely to smoke, drink, use hard drugs, or get pregnant. The rates of all these behaviors have plummeted by more than half.” Zhang continues: “By coincidence or not, the rates of depression and anxiety in teenagers have steadily increased …The cause of the teen mental-health crisis is a topic of debate, much of it recently centered on the role of social media. But it’s hard to imagine that a diminished tolerance for risk and un­certainty in teenagers is not affecting their well-being.” Zhang writes: “Most parents agree—in the abstract—that kids need to confront their own challenges and make their own mistakes as they grow up. They need to learn how to ask for help when lost. They need to face the consequences of oversleeping for a math test before they oversleep for a job interview. But when you’re hovering digitally, phone in hand, it is so natural to want to help and so easy to intervene.” Sarah Zhang’s “ The Geo-Located Generation ” was published today at TheAtlantic.com. Please reach out with any questions or requests. Press contacts: Anna Bross and Paul Jackson | The Atlantic press@theatlantic.com"
-    },
-    {
-      "title": "The One Source Bob Woodward Can’t Get to Talk",
-      "link": "https://www.theatlantic.com/magazine/2026/12/bob-woodward-secrets-sources-watergate/689022/",
-      "author": "",
-      "published": "2026-11-09T13:00:00+00:00",
-      "category": "精选",
-      "summary": "In a new memoir, the legendary reporter reveals his methods—but little of himself."
-    },
-    {
-      "title": "The Parents Who Never Stop Tracking Their Kids",
-      "link": "https://www.theatlantic.com/magazine/2026/12/location-tracking-apps-parental-surveillance/689031/",
-      "author": "",
-      "published": "2026-11-09T12:30:00+00:00",
-      "category": "科技",
-      "summary": "Tech has made it easy for parents to surveil their kids all the way through college—and beyond."
-    },
-    {
-      "title": "Biden: What Trump Did on January 6 ‘Should Follow Him to His Grave’",
-      "link": "https://www.theatlantic.com/politics/2026/11/biden-trump-democracy-elections/689343/",
-      "author": "",
-      "published": "2026-11-09T10:00:00+00:00",
-      "category": "精选",
-      "summary": "In an excerpt from his forthcoming book, the former president calls on Americans to defend their democracy."
-    },
-    {
-      "title": "Perhaps Connecting Fridges to the Internet Was a Bad Idea",
-      "link": "https://www.theatlantic.com/technology/2026/11/fridge-hacks-europe-supermarkets/689328/",
-      "author": "",
-      "published": "2026-11-08T19:19:00+00:00",
-      "category": "科技",
-      "summary": "You may not need a smart fridge, but they’ve become essential for the grocery industry. That’s creating new openings for hackers."
-    },
-    {
-      "title": "On SNL , the Struggle (For Power) Was Real",
-      "link": "https://www.theatlantic.com/culture/2026/11/saturday-night-live-james-talarico-cold-open/689344/",
-      "author": "",
-      "published": "2026-11-08T17:59:58+00:00",
-      "category": "精选",
-      "summary": "In last night’s episode, the show took on the midterm elections, one stolen scene at a time."
-    },
-    {
-      "title": "Poem for the WaterShed",
-      "link": "https://www.theatlantic.com/magazine/2026/12/gretel-ehrlich-poem-for-the-watershed/689025/",
-      "author": "",
-      "published": "2026-11-08T17:00:00+00:00",
-      "category": "全部",
-      "summary": "A poem"
-    },
-    {
-      "title": "The Democrats’ Fight Over Israel Is Just Beginning",
-      "link": "https://www.theatlantic.com/politics/2026/11/michigan-democrats-jewish-muslim-israel/689321/",
-      "author": "",
-      "published": "2026-11-08T15:59:46+00:00",
-      "category": "精选",
-      "summary": "Divisions over Israel broke open in Michigan, and they will continue when the party controls Congress."
-    },
-    {
-      "title": "Look Closer: A Mysterious Pair of Mittens",
-      "link": "https://www.theatlantic.com/magazine/2026/12/ethel-dougan-mittens/689027/",
-      "author": "",
-      "published": "2026-11-08T15:00:00+00:00",
-      "category": "全部",
-      "summary": "The peculiar shape of these hand warmers, captured in a WPA watercolor, reveals their history and purpose."
     }
   ]
 }
