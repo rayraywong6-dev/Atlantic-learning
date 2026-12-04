@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:36:29.894844+00:00",
+  "updated_at": "2026-12-04T01:03:14.264664+00:00",
   "article_count": 250,
   "feeds": {
     "全部": "https://www.theatlantic.com/feed/all/",
@@ -18,6 +18,126 @@
       "published": "Thu, 01 Mar 1860 12:00:00 -045602",
       "category": "精选",
       "summary": "A short story"
+    },
+    {
+      "title": "What the AIDS Crisis Left Behind",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/what-the-aids-crisis-left-behind/689665/",
+      "author": "",
+      "published": "2026-12-04T00:48:00+00:00",
+      "category": "精选",
+      "summary": "Even as attitudes toward the disease have shifted, many people still struggle with fears and stigma."
+    },
+    {
+      "title": "The Day Republicans Fell Out of Line",
+      "link": "https://www.theatlantic.com/politics/2026/12/jensen-huang-nvidia-republicans-hearing/689658/",
+      "author": "",
+      "published": "2026-12-03T23:32:08+00:00",
+      "category": "精选",
+      "summary": "The GOP pummeled Jensen Huang—and tested how much space it could create from a lame-duck president."
+    },
+    {
+      "title": "It’s Okay! Jensen Huang Says He Learned a Lot.",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/jensen-huang-testimony-lessons-learmed/689664/",
+      "author": "",
+      "published": "2026-12-03T22:37:00+00:00",
+      "category": "精选",
+      "summary": "Great news: He’ll be a better CEO now."
+    },
+    {
+      "title": "Kushner and Witkoff Don’t Understand the Ukraine War—But Putin Does",
+      "link": "https://www.theatlantic.com/ideas/2026/12/kushner-witkoff-ukraine-negotiations/689662/",
+      "author": "",
+      "published": "2026-12-03T21:54:03+00:00",
+      "category": "精选",
+      "summary": "The president’s representatives think Ukrainians should just surrender their existence."
+    },
+    {
+      "title": "The Myth of Jensen Huang Is Unraveling",
+      "link": "https://www.theatlantic.com/technology/2026/12/jensen-huang-senate-hearing-nvidia/689656/",
+      "author": "",
+      "published": "2026-12-03T20:57:00+00:00",
+      "category": "科技",
+      "summary": "An embarrassing day for the Nvidia CEO"
+    },
+    {
+      "title": "America’s Other Christmas Tradition",
+      "link": "https://www.theatlantic.com/culture/2026/12/american-jews-chinese-food-christmas/689645/",
+      "author": "",
+      "published": "2026-12-03T18:39:59+00:00",
+      "category": "精选",
+      "summary": "More than half of Jews who don’t celebrate Christmas spend the holiday eating Chinese food."
+    },
+    {
+      "title": "You, Too, Can Invest Like Warren Buffett",
+      "link": "https://www.theatlantic.com/ideas/2026/12/investing-warren-buffett-berkshire-hathaway/689647/",
+      "author": "",
+      "published": "2026-12-03T17:47:00+00:00",
+      "category": "精选",
+      "summary": "Dismissing his success as luck overlooks the profundity of his choices."
+    },
+    {
+      "title": "The Return of One of Cinema’s Most Unique Filmmakers",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/mike-leigh-tender-loving-care-video-village/689651/",
+      "author": "",
+      "published": "2026-12-03T17:27:22+00:00",
+      "category": "精选",
+      "summary": "Mike Leigh’s theatrical approach yields unexpected examinations of our most intimate connections."
+    },
+    {
+      "title": "So Long to the Last Quiet Billionaire",
+      "link": "https://www.theatlantic.com/ideas/2026/12/warren-buffet-othmer-reflection/689649/",
+      "author": "",
+      "published": "2026-12-03T15:41:00+00:00",
+      "category": "精选",
+      "summary": "Warren Buffett was a remnant of a world where people could get rich by investing, saving, and sacrificing."
+    },
+    {
+      "title": "A Bright View of Saturn",
+      "link": "https://www.theatlantic.com/photography/2026/12/day-3-2026-space-telescope-advent-calendar-bright-view-saturn/689626/",
+      "author": "",
+      "published": "2026-12-03T15:38:28+00:00",
+      "category": "精选",
+      "summary": "Day 3 of the 2026 Space Telescope Advent Calendar"
+    },
+    {
+      "title": "Imagine If Aaron Rodgers Were Your Co-Worker",
+      "link": "https://www.theatlantic.com/culture/2026/12/aaron-rodgers-mike-mccarthy/689648/",
+      "author": "",
+      "published": "2026-12-03T15:00:00+00:00",
+      "category": "精选",
+      "summary": "In publicly criticizing the Pittsburgh Steelers’ head coach, the once-great quarterback exposed himself as an office backstabber."
+    },
+    {
+      "title": "The Atlantic 10",
+      "link": "https://www.theatlantic.com/books/2026/12/best-books-2026-emma-cline-marlon-james/689457/",
+      "author": "",
+      "published": "2026-12-03T12:00:00+00:00",
+      "category": "精选",
+      "summary": "The books from 2026 that made us think the most"
+    },
+    {
+      "title": "The End of the Netanyahu Era?",
+      "link": "https://www.theatlantic.com/podcasts/2026/12/israel-government-netanyahu-eisenkot/689636/",
+      "author": "",
+      "published": "2026-12-03T11:00:00+00:00",
+      "category": "精选",
+      "summary": "A new government could be taking shape in Israel without its longtime leader."
+    },
+    {
+      "title": "Humanity Has Reached Its Upper Bound in Math",
+      "link": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
+      "author": "",
+      "published": "2026-12-03T11:00:00+00:00",
+      "category": "精选",
+      "summary": "The subject is for machines now."
+    },
+    {
+      "title": "Abdul El-Sayed’s Trump Approach Is a Rorschach Test",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/el-sayed-trump-democrats-test/689638/",
+      "author": "",
+      "published": "2026-12-02T23:31:00+00:00",
+      "category": "精选",
+      "summary": "But it’s not one that falls along clean ideological lines."
     },
     {
       "title": "The Global Reverberations of Jensen Huang’s Mistakes",
@@ -41,7 +161,7 @@
       "author": "",
       "published": "2026-12-02T17:56:16+00:00",
       "category": "精选",
-      "summary": "Heavy rains, high winds, and unusually high tides have been battering Southern California for more than a week. El Niño–fueled weather systems have caused widespread damage along the coastline and threaten mud flows across recent burn areas."
+      "summary": "Heavy rains, high winds, and unusually high tides have been battering Southern California and coastal parts of the state for more than a week. El Niño–fueled weather systems have caused widespread damage along the coastline and threaten mudflows across recent burn areas."
     },
     {
       "title": "How Trump Made Buying American Weapons a Bad Deal",
@@ -56,7 +176,7 @@
       "link": "https://www.theatlantic.com/photography/2026/12/day-2-2026-space-telescope-advent-calendar-dense-stellar-nursery/689614/",
       "author": "",
       "published": "2026-12-02T15:49:06+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "Day 2 of the 2026 Space Telescope Advent Calendar"
     },
     {
@@ -64,7 +184,7 @@
       "link": "https://www.theatlantic.com/science/2026/12/california-flooding/689618/",
       "author": "",
       "published": "2026-12-02T14:55:56+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "Fires. Mudslides. Floods. Earthquakes. The state can’t catch a break."
     },
     {
@@ -80,7 +200,7 @@
       "link": "https://www.theatlantic.com/ideas/2026/12/aqua-splash-2026-color/689616/",
       "author": "",
       "published": "2026-12-02T13:00:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "“Aqua Splash” has the potential to end this infernal tradition at long last."
     },
     {
@@ -88,7 +208,7 @@
       "link": "https://www.theatlantic.com/books/2026/12/self-portrait-objects-of-desire-celia-paul-memoirs-solitude/689611/",
       "author": "",
       "published": "2026-12-02T13:00:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "The painter Celia Paul is a mother and has had romantic partners. Yet she has prioritized solitude for decades."
     },
     {
@@ -1890,126 +2010,6 @@
       "published": "2026-11-10T17:42:29+00:00",
       "category": "全部",
       "summary": "A Republican lawmaker is forcing a vote on impeaching the defense secretary based on these eight charges."
-    },
-    {
-      "title": "Trump Has Been Corroded by Hate",
-      "link": "https://www.theatlantic.com/ideas/2026/11/trump-hate-legacy/689362/",
-      "author": "",
-      "published": "2026-11-10T17:00:35+00:00",
-      "category": "全部",
-      "summary": "And he has, in turn, also corroded the soul of his party."
-    },
-    {
-      "title": "Can Democrats Hold Trump Accountable?",
-      "link": "https://www.theatlantic.com/politics/2026/11/democrats-trump-investigations-corruption/689354/",
-      "author": "",
-      "published": "2026-11-10T16:51:36+00:00",
-      "category": "全部",
-      "summary": "They’re preparing investigations on numerous fronts, but the president knows how to stonewall."
-    },
-    {
-      "title": "The Unbearable Mediocrity of Microdramas",
-      "link": "https://www.theatlantic.com/culture/2026/11/microdramas-festival-vertical-entertainment/689361/",
-      "author": "",
-      "published": "2026-11-10T16:29:28+00:00",
-      "category": "全部",
-      "summary": "A new festival devoted to vertical-video series tries to make a case for the format."
-    },
-    {
-      "title": "Can ICE Be Abolished Now?",
-      "link": "https://www.theatlantic.com/podcasts/2026/11/can-ice-be-abolished-now/689046/",
-      "author": "",
-      "published": "2026-11-10T16:00:00+00:00",
-      "category": "全部",
-      "summary": "How a Democratic Congress could stop the runaway federal agency"
-    },
-    {
-      "title": "The Trolls’ Comeuppance",
-      "link": "https://www.theatlantic.com/ideas/2026/11/attention-economy-republicans-failure/689347/",
-      "author": "",
-      "published": "2026-11-10T15:02:03+00:00",
-      "category": "全部",
-      "summary": "How the attention economy turned on Republicans"
-    },
-    {
-      "title": "Getting Too Close to Trump Was a Mistake",
-      "link": "https://www.theatlantic.com/ideas/2026/11/silicon-valley-trump-administration/689360/",
-      "author": "",
-      "published": "2026-11-10T14:30:00+00:00",
-      "category": "精选",
-      "summary": "For Silicon Valley leaders, cozying up to the Trump administration has led to a series of spectacular failures."
-    },
-    {
-      "title": "The Lost World of Aquaterra",
-      "link": "https://www.theatlantic.com/magazine/2026/12/aquaterra-ancient-human-migration/689029/",
-      "author": "",
-      "published": "2026-11-10T12:00:00+00:00",
-      "category": "精选",
-      "summary": "Most of human history is waiting to be found. And it’s underwater."
-    },
-    {
-      "title": "What I Learned About Christmas—And Life—By Starring* in a Hallmark Movie",
-      "link": "https://www.theatlantic.com/magazine/2026/12/hallmark-christmas-movie-actor/689028/",
-      "author": "",
-      "published": "2026-11-10T12:00:00+00:00",
-      "category": "精选",
-      "summary": "*Playing a minor character"
-    },
-    {
-      "title": "Reading Isn’t Over Yet",
-      "link": "https://www.theatlantic.com/magazine/2026/12/the-commons/689017/",
-      "author": "",
-      "published": "2026-11-10T12:00:00+00:00",
-      "category": "精选",
-      "summary": "Readers respond to our August 2026 cover story and more."
-    },
-    {
-      "title": "A Scandal at the Center of the Economy",
-      "link": "https://www.theatlantic.com/technology/2026/11/jensen-huang-chinese-spy/689357/",
-      "author": "",
-      "published": "2026-11-10T00:28:50+00:00",
-      "category": "科技",
-      "summary": "Silicon Valley and Trump seem determined to protect the Nvidia-state at any cost."
-    },
-    {
-      "title": "The End of Stephen Miller’s Recusals",
-      "link": "https://www.theatlantic.com/politics/2026/11/stephen-miller-katie-ai-stock/689356/",
-      "author": "",
-      "published": "2026-11-09T23:52:00+00:00",
-      "category": "精选",
-      "summary": "The White House says Trump’s chief of staff is free to engage on AI and space matters after his wife ended several potential conflicts of interest."
-    },
-    {
-      "title": "The Inconvenient Truth at the Center of the Immigration Debate",
-      "link": "https://www.theatlantic.com/ideas/2026/11/immigration-trump-border-asylum/689318/",
-      "author": "",
-      "published": "2026-11-09T23:52:00+00:00",
-      "category": "精选",
-      "summary": "America’s asylum system is broken."
-    },
-    {
-      "title": "Congress vs. Hegseth",
-      "link": "https://www.theatlantic.com/podcasts/2026/11/ra-iran-fallout/689349/",
-      "author": "",
-      "published": "2026-11-09T23:33:06+00:00",
-      "category": "全部",
-      "summary": "What’s next for the war in Iran—and the secretary who’s the face of it?"
-    },
-    {
-      "title": "Trump Slides Into His Lame-Duck Era",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/trump-lame-duck-era-dana-white/689355/",
-      "author": "",
-      "published": "2026-11-09T21:45:00+00:00",
-      "category": "全部",
-      "summary": "The Dana White debacle is a first glimpse at a president whose power has been sapped."
-    },
-    {
-      "title": "The Color and Lights of Diwali 2026",
-      "link": "https://www.theatlantic.com/photography/2026/11/photos-lights-diwali-2026/689348/",
-      "author": "",
-      "published": "2026-11-09T20:44:30+00:00",
-      "category": "全部",
-      "summary": "Hindus, Buddhists, Jains, Sikhs, and others around the world are celebrating the five-day festival of Diwali. Observers offer prayers and use fireworks, lanterns, and colorful lights to celebrate the triumph of light over darkness, good over evil, and knowledge over ignorance."
     }
   ]
 }
