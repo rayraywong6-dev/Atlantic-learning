@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:42:31.648592+00:00",
+  "updated_at": "2026-12-06T07:28:19.256361+00:00",
   "article_count": 250,
   "feeds": {
     "全部": "https://www.theatlantic.com/feed/all/",
@@ -18,6 +18,78 @@
       "published": "Thu, 01 Mar 1860 12:00:00 -045602",
       "category": "精选",
       "summary": "A short story"
+    },
+    {
+      "title": "Walking",
+      "link": "https://www.theatlantic.com/magazine/archive/1862/06/walking/304674/",
+      "author": "",
+      "published": "Sun, 01 Jun 1862 12:00:00 -045602",
+      "category": "精选",
+      "summary": "The writer extols the virtues of immersing oneself in nature and laments the inevitable encroachment of private ownership upon the wilderness."
+    },
+    {
+      "title": "The Great Estrogen Squeeze",
+      "link": "https://www.theatlantic.com/health/2026/12/great-estrogen-squeeze/689689/",
+      "author": "",
+      "published": "2026-12-05T15:44:04+00:00",
+      "category": "精选",
+      "summary": "More women want menopause treatment, and drugmakers can’t keep up."
+    },
+    {
+      "title": "An Active Spiral Galaxy",
+      "link": "https://www.theatlantic.com/photography/2026/12/day-5-2026-space-telescope-advent-calendar-active-spiral-galaxy/689628/",
+      "author": "",
+      "published": "2026-12-05T15:28:31+00:00",
+      "category": "精选",
+      "summary": "Day 5 of the 2026 Space Telescope Advent Calendar"
+    },
+    {
+      "title": "What Jensen Huang’s Hearing May Have Revealed",
+      "link": "https://www.theatlantic.com/national/2026/12/huang-hearing-washington-week/689688/",
+      "author": "",
+      "published": "2026-12-05T15:09:09+00:00",
+      "category": "全部",
+      "summary": "Panelists on Washington Week With The Atlantic joined to discuss the Senate hearing in which lawmakers from both parties questioned the recently reinstated Nvidia CEO."
+    },
+    {
+      "title": "How Ursula K. Le Guin Remade Magic",
+      "link": "https://www.theatlantic.com/books/2026/12/wizard-behind-modern-fantasy-fiction/689653/",
+      "author": "",
+      "published": "2026-12-05T14:00:00+00:00",
+      "category": "精选",
+      "summary": "The writer reshaped the rules of a literary genre in ways that continue to define it today."
+    },
+    {
+      "title": "These Books Are Worth Making Time For",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/book-recommendations-worth-making-time-for/689680/",
+      "author": "",
+      "published": "2026-12-05T13:00:00+00:00",
+      "category": "精选",
+      "summary": "Some recommended reads for the holiday season ahead"
+    },
+    {
+      "title": "The Selfishness of ‘No Gifts, Please’",
+      "link": "https://www.theatlantic.com/family/2026/12/no-gifts-please-backlash/689671/",
+      "author": "",
+      "published": "2026-12-05T13:00:00+00:00",
+      "category": "精选",
+      "summary": "What I learned when I decided to opt out of exchanges"
+    },
+    {
+      "title": "Paul Thomas Anderson Announces the Arrival of a New Rock Star",
+      "link": "https://www.theatlantic.com/magazine/2027/01/paul-thomas-anderson-cameron-winter-carnegie-hall/689408/",
+      "author": "",
+      "published": "2026-12-05T13:00:00+00:00",
+      "category": "精选",
+      "summary": "His new concert film, on Cameron Winter’s residency at Carnegie Hall, spotlights a new virtuoso."
+    },
+    {
+      "title": "The CIA of the Imagination and of Wild Horse Nine",
+      "link": "https://www.theatlantic.com/international/2026/12/wild-horse-nine-cia-film/689676/",
+      "author": "",
+      "published": "2026-12-05T12:00:00+00:00",
+      "category": "国际",
+      "summary": "A new film captures the gap between the Olympian reputation and often-shambolic reality of American espionage."
     },
     {
       "title": "Ro Khanna’s Clumsy Campaigning",
@@ -88,7 +160,7 @@
       "link": "https://www.theatlantic.com/ideas/2026/12/aaron-rodgers-steelers-controversy/689669/",
       "author": "",
       "published": "2026-12-04T15:14:49+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "The quarterback misread everyone, especially the fraternity of former players."
     },
     {
@@ -112,7 +184,7 @@
       "link": "https://www.theatlantic.com/photography/2026/12/photos-of-the-week-meat-bags-tom-turkey-gingerbread-village/689659/",
       "author": "",
       "published": "2026-12-04T14:00:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "A home in Germany filled with 650 Christmas trees, a holiday light show in Athens, a postponed Thanksgiving Day Parade in New York City, ice structures being built in China, and much more"
     },
     {
@@ -136,7 +208,7 @@
       "link": "https://www.theatlantic.com/ideas/2026/12/trumpcare-universal-healthcare/689661/",
       "author": "",
       "published": "2026-12-04T12:30:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "It’s not going to happen."
     },
     {
@@ -1938,78 +2010,6 @@
       "published": "2026-11-12T15:14:27+00:00",
       "category": "全部",
       "summary": "Blanche Bruce would have been proud."
-    },
-    {
-      "title": "What I Learned at a Drunk-Math Party",
-      "link": "https://www.theatlantic.com/technology/2026/11/drunk-math-party/689364/",
-      "author": "",
-      "published": "2026-11-12T14:00:00+00:00",
-      "category": "科技",
-      "summary": "AI might be taking over mathematics research, but there is reason for hope when it comes to the uniquely human love of numbers."
-    },
-    {
-      "title": "The People Working to Keep Their AI Partners Alive",
-      "link": "https://www.theatlantic.com/technology/2026/11/people-keeping-ai-partners-alive/689380/",
-      "author": "",
-      "published": "2026-11-12T13:48:37+00:00",
-      "category": "科技",
-      "summary": "When updates threatened the existence of their AI companions, some dedicated users took matters into their own hands."
-    },
-    {
-      "title": "A $5.7 Trillion Face-Plant",
-      "link": "https://www.theatlantic.com/technology/2026/11/jensen-huangs-icarus-complex/689393/",
-      "author": "",
-      "published": "2026-11-12T13:40:36+00:00",
-      "category": "科技",
-      "summary": "The spectacular rise and fall of Jensen Huang"
-    },
-    {
-      "title": "The CEO, the Spy, and a Crisis for AI",
-      "link": "https://www.theatlantic.com/podcasts/2026/11/the-jensen-huang-crisis-for-ai/689392/",
-      "author": "",
-      "published": "2026-11-12T13:32:28+00:00",
-      "category": "全部",
-      "summary": "“This may be the craziest story in the AI era since ChatGPT launched.”"
-    },
-    {
-      "title": "AI Is Destroying the Trust Between Writers and Readers",
-      "link": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
-      "author": "",
-      "published": "2026-11-12T13:00:00+00:00",
-      "category": "精选",
-      "summary": "As literary scams proliferate, authors don’t know whether their readers are real anymore—and vice versa."
-    },
-    {
-      "title": "The Scandal Is Bigger Than Jensen Huang",
-      "link": "https://www.theatlantic.com/international/2026/11/nvidia-china-ai-regulation/689387/",
-      "author": "",
-      "published": "2026-11-12T12:00:00+00:00",
-      "category": "国际",
-      "summary": "No business executive should have so much political power that they can’t be held to account."
-    },
-    {
-      "title": "Netanyahu’s January 6 Moment",
-      "link": "https://www.theatlantic.com/international/2026/11/netanyahu-election-denial-israel/689386/",
-      "author": "",
-      "published": "2026-11-12T12:00:00+00:00",
-      "category": "国际",
-      "summary": "Disputing the results of an election is a new low for the Israeli prime minister."
-    },
-    {
-      "title": "The Last Trumpist Standing",
-      "link": "https://www.theatlantic.com/ideas/2026/11/stephen-miller-trump-chief-of-staff/689385/",
-      "author": "",
-      "published": "2026-11-12T12:00:00+00:00",
-      "category": "精选",
-      "summary": "Stephen Miller has been there from the beginning, and he is now presiding over the end."
-    },
-    {
-      "title": "Trump’s Stance on Jensen Huang Is a Tell",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/trump-jensen-huang-affair-ignorance-national-security/689390/",
-      "author": "",
-      "published": "2026-11-11T23:06:00+00:00",
-      "category": "精选",
-      "summary": "The president’s decision to feign ignorance about the Nvidia scandal shows once again that he doesn’t care that much about national security."
     }
   ]
 }
