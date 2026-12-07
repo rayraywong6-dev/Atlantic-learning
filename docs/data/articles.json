@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:28:19.256361+00:00",
+  "updated_at": "2026-12-07T08:03:50.590289+00:00",
   "article_count": 250,
   "feeds": {
     "全部": "https://www.theatlantic.com/feed/all/",
@@ -26,6 +26,86 @@
       "published": "Sun, 01 Jun 1862 12:00:00 -045602",
       "category": "精选",
       "summary": "The writer extols the virtues of immersing oneself in nature and laments the inevitable encroachment of private ownership upon the wilderness."
+    },
+    {
+      "title": "SNL Gets Why the Jensen Huang Scandal Is So Addictive",
+      "link": "https://www.theatlantic.com/culture/2026/12/snl-jensen-huang-senate-cold-open/689691/",
+      "author": "",
+      "published": "2026-12-06T20:04:24+00:00",
+      "category": "精选",
+      "summary": "The show’s cold open argued that the Nvidia scandal isn’t going away anytime soon—to the benefit of politicians on both sides of the aisle."
+    },
+    {
+      "title": "The Bookstore",
+      "link": "https://www.theatlantic.com/magazine/2027/01/michael-collier-bookstore/689419/",
+      "author": "",
+      "published": "2026-12-06T17:00:00+00:00",
+      "category": "精选",
+      "summary": "A poem"
+    },
+    {
+      "title": "A ‘Superbubble’ at the Heart of a Nebula",
+      "link": "https://www.theatlantic.com/photography/2026/12/day-6-2026-space-telescope-advent-calendar-superbubble-heart-nebula/689629/",
+      "author": "",
+      "published": "2026-12-06T15:14:09+00:00",
+      "category": "精选",
+      "summary": "Day 6 of the 2026 Space Telescope Advent Calendar"
+    },
+    {
+      "title": "A Press Secretary Who Obviously Loves Giving Information to Journalists",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/mike-waltz-job-press-secretary/689690/",
+      "author": "",
+      "published": "2026-12-06T15:03:00+00:00",
+      "category": "精选",
+      "summary": "Mike Waltz was made for this job."
+    },
+    {
+      "title": "What Is Fiction For?",
+      "link": "https://www.theatlantic.com/podcasts/2026/12/what-is-fiction-for/689625/",
+      "author": "",
+      "published": "2026-12-06T14:00:00+00:00",
+      "category": "精选",
+      "summary": "The novelist George Saunders became famous as a guru of kindness, but at his desk he’s just trying to write one true sentence."
+    },
+    {
+      "title": "The Unlikely Answer to Russia’s Jet-Powered Drones",
+      "link": "https://www.theatlantic.com/international/2026/12/russia-ukraine-nato-jet-powered-drones/689682/",
+      "author": "",
+      "published": "2026-12-06T13:30:00+00:00",
+      "category": "国际",
+      "summary": "Young Ukrainian fighter pilots have made NATO’s cast-off F-16 warplanes into the single best instrument for protecting their country’s skies."
+    },
+    {
+      "title": "Why Massachusetts Spent $1 Billion to Build a Nearly Empty Train",
+      "link": "https://www.theatlantic.com/ideas/2026/12/infastructure-trains-south-coast-rail-progressives/689681/",
+      "author": "",
+      "published": "2026-12-06T13:00:00+00:00",
+      "category": "精选",
+      "summary": "Progressives have yet to accept that to do big things, an activist government needs to be empowered to decide to make some citizens unhappy."
+    },
+    {
+      "title": "Look Closer: A Visual Love Letter",
+      "link": "https://www.theatlantic.com/magazine/2027/01/eye-of-marie-caroline-duchess-of-aumale/689405/",
+      "author": "",
+      "published": "2026-12-06T13:00:00+00:00",
+      "category": "精选",
+      "summary": "What a tiny portrait of the eye of the duchess of Aumale can teach us about desire"
+    },
+    {
+      "title": "The Joy of Sharing Old Favorites With Loved Ones",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/joy-sharing-old-favorites-with-loved-ones-culture-entertainment-recs/689683/",
+      "author": "",
+      "published": "2026-12-06T12:00:00+00:00",
+      "category": "精选",
+      "summary": "Culture and entertainment recommendations including Dead Poets Society , Freaks and Geeks , and more"
+    },
+    {
+      "title": "James Talarico and the Politics of Restraint",
+      "link": "https://www.theatlantic.com/politics/2026/12/james-talarico-democrats-young-men/689668/",
+      "author": "",
+      "published": "2026-12-06T12:00:00+00:00",
+      "category": "精选",
+      "summary": "Democrats reaped the rewards of being relentlessly, and often cringe-inducingly, themselves."
     },
     {
       "title": "The Great Estrogen Squeeze",
@@ -80,7 +160,7 @@
       "link": "https://www.theatlantic.com/magazine/2027/01/paul-thomas-anderson-cameron-winter-carnegie-hall/689408/",
       "author": "",
       "published": "2026-12-05T13:00:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "His new concert film, on Cameron Winter’s residency at Carnegie Hall, spotlights a new virtuoso."
     },
     {
@@ -96,7 +176,7 @@
       "link": "https://www.theatlantic.com/newsletters/2026/12/ro-khanna-campaigning-democratic-voters/689687/",
       "author": "",
       "published": "2026-12-04T22:21:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "The representative is aware that Democratic voters want to see more combative leadership, but his attempts to deliver it keep landing awkwardly."
     },
     {
@@ -112,7 +192,7 @@
       "link": "https://www.theatlantic.com/culture/2026/12/kennedy-center-renovation/689685/",
       "author": "",
       "published": "2026-12-04T21:38:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "The distressed arts complex can finally proceed with a renovation. Only the president is standing in the way."
     },
     {
@@ -120,7 +200,7 @@
       "link": "https://www.theatlantic.com/podcasts/2026/12/the-humiliation-of-jensen-huang/689670/",
       "author": "",
       "published": "2026-12-04T21:06:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "And what it means for the balance of power between Silicon Valley and Washington"
     },
     {
@@ -128,7 +208,7 @@
       "link": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/",
       "author": "",
       "published": "2026-12-04T19:41:52+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "Jensen Huang is taking them for fools."
     },
     {
@@ -136,7 +216,7 @@
       "link": "https://www.theatlantic.com/newsletters/2026/12/books-briefing-reading-dating-singles/689679/",
       "author": "",
       "published": "2026-12-04T19:15:00+00:00",
-      "category": "精选",
+      "category": "全部",
       "summary": "Does reading make you hotter?"
     },
     {
@@ -1930,86 +2010,6 @@
       "published": "2026-11-13T13:40:49+00:00",
       "category": "精选",
       "summary": "The blue wave carried some unexpected candidates to victory."
-    },
-    {
-      "title": "Zelda ’s Midlife Crisis",
-      "link": "https://www.theatlantic.com/ideas/2026/11/new-zelda-review-nostalgia/689420/",
-      "author": "",
-      "published": "2026-11-13T13:00:00+00:00",
-      "category": "精选",
-      "summary": "A remake of a 28-year-old Nintendo video game delivers a comforting but mistaken dream of childhood’s eternal purity."
-    },
-    {
-      "title": "The Writer Who Made Food Fun",
-      "link": "https://www.theatlantic.com/books/2026/11/m-f-k-fisher-made-food-writing-pleasurable-book-review/689398/",
-      "author": "",
-      "published": "2026-11-13T13:00:00+00:00",
-      "category": "精选",
-      "summary": "M. F. K. Fisher set the standard for clever and joyful culinary writing. She could also teach modern memoirists a thing or two."
-    },
-    {
-      "title": "Photos of the Week: Snailly Bridge, Maple Leaves, Frogman Command",
-      "link": "https://www.theatlantic.com/photography/2026/11/photos-week-snailly-bridge-maple-leaves-frogman-command/689397/",
-      "author": "",
-      "published": "2026-11-13T12:30:00+00:00",
-      "category": "精选",
-      "summary": "A Hindu festival dedicated to dogs in Nepal, a boxing tournament in Colombia, the Ministry of Fun’s Santa School in London, snowfall in Norway, smoggy skies in India, and much more"
-    },
-    {
-      "title": "The Shamelessness of Marco Rubio",
-      "link": "https://www.theatlantic.com/culture/2026/11/marco-rubio-flights-football/689424/",
-      "author": "",
-      "published": "2026-11-13T12:10:00+00:00",
-      "category": "精选",
-      "summary": "The secretary of state has spent more than $1.2 million in taxpayer funds on personal flights—including taking military jets to football games."
-    },
-    {
-      "title": "What the Iraq War Foretold About How the Iran War Will End",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/politics-or-iran-war-bush-trump/689421/",
-      "author": "",
-      "published": "2026-11-12T22:46:00+00:00",
-      "category": "全部",
-      "summary": "The political fight over how to resolve the current conflict may be just beginning."
-    },
-    {
-      "title": "The Jensen Huang Scandal Should Change Everything",
-      "link": "https://www.theatlantic.com/international/2026/11/nvidia-affair-chips-china/689417/",
-      "author": "",
-      "published": "2026-11-12T21:35:14+00:00",
-      "category": "国际",
-      "summary": "America needs a new approach to AI."
-    },
-    {
-      "title": "An Offbeat Director Worth Your Time",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/paper-tiger-james-gray-video-village/689416/",
-      "author": "",
-      "published": "2026-11-12T21:23:34+00:00",
-      "category": "精选",
-      "summary": "James Gray makes good movies with big-name actors and big budgets, but hasn’t gotten mainstream acclaim."
-    },
-    {
-      "title": "Investigating Michel Houellebecq Is a Dangerous Mistake",
-      "link": "https://www.theatlantic.com/ideas/2026/11/michel-houellebecq-investigation-france/689415/",
-      "author": "",
-      "published": "2026-11-12T21:13:00+00:00",
-      "category": "全部",
-      "summary": "The French writer’s comments about Muslims could lead to criminal charges, which should concern anyone who professes to care about free speech."
-    },
-    {
-      "title": "Why Black Voters Abandoned Trump",
-      "link": "https://www.theatlantic.com/politics/2026/11/black-voters-redistricting-midterms/689389/",
-      "author": "",
-      "published": "2026-11-12T15:57:00+00:00",
-      "category": "全部",
-      "summary": "A shift toward the Republican Party didn’t survive contact with the president’s agenda."
-    },
-    {
-      "title": "Scott Colom Is Mississippi’s First Black Senator in 150 Years",
-      "link": "https://www.theatlantic.com/ideas/2026/11/scott-colom-us-senate-democrats/689395/",
-      "author": "",
-      "published": "2026-11-12T15:14:27+00:00",
-      "category": "全部",
-      "summary": "Blanche Bruce would have been proud."
     }
   ]
 }
