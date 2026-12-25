@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:59:53.656024+00:00",
+  "updated_at": "2026-12-25T05:57:03.071587+00:00",
   "article_count": 250,
   "feeds": {
     "全部": "https://www.theatlantic.com/feed/all/",
@@ -26,6 +26,102 @@
       "published": "Sun, 01 Jun 1862 12:00:00 -045602",
       "category": "精选",
       "summary": "The writer extols the virtues of immersing oneself in nature and laments the inevitable encroachment of private ownership upon the wilderness."
+    },
+    {
+      "title": "I am Older, Grumpier, and More Grateful This Christmas",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/aging-cranky-and-grateful-at-christmas/689978/",
+      "author": "",
+      "published": "2026-12-24T18:29:00+00:00",
+      "category": "精选",
+      "summary": "Perspective is both harder and easier to hold on to as you age."
+    },
+    {
+      "title": "Why ‘Dunesday’ Didn’t Feel Like ‘Barbenheimer’",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/avengers-doomsday-dune-part-three-box-office-video-village/689972/",
+      "author": "",
+      "published": "2026-12-24T17:48:02+00:00",
+      "category": "精选",
+      "summary": "This year’s blockbuster duel isn’t quite the cultural phenomenon it could have been."
+    },
+    {
+      "title": "The Cat’s Paw Nebula",
+      "link": "https://www.theatlantic.com/photography/2026/12/day-24-of-the-2026-space-telescope-advent-calendar-the-cats-paw-nebula/689747/",
+      "author": "",
+      "published": "2026-12-24T16:29:32+00:00",
+      "category": "精选",
+      "summary": "Day 24 of the 2026 Space Telescope Advent Calendar"
+    },
+    {
+      "title": "At Least We’re Not Fighting About Starbucks Cups Anymore",
+      "link": "https://www.theatlantic.com/ideas/2026/12/christmas-wars-james-talarico/689961/",
+      "author": "",
+      "published": "2026-12-24T15:00:00+00:00",
+      "category": "精选",
+      "summary": "The Christmas wars are back and better than ever."
+    },
+    {
+      "title": "Trump’s Time Tax",
+      "link": "https://www.theatlantic.com/ideas/2026/12/red-cross-building-deal/689962/",
+      "author": "",
+      "published": "2026-12-24T13:00:00+00:00",
+      "category": "精选",
+      "summary": "The president’s deal to buy the D.C. headquarters of the American Red Cross comes at a high price."
+    },
+    {
+      "title": "Seriously, Buy a Road Atlas",
+      "link": "https://www.theatlantic.com/technology/2026/12/road-atlas-return/689960/",
+      "author": "",
+      "published": "2026-12-24T13:00:00+00:00",
+      "category": "科技",
+      "summary": "Hear me out."
+    },
+    {
+      "title": "The Hallmark Christmas Juggernaut",
+      "link": "https://www.theatlantic.com/podcasts/2026/12/hallmark-christmas-juggernaut/689932/",
+      "author": "",
+      "published": "2026-12-24T13:00:00+00:00",
+      "category": "精选",
+      "summary": "A fan attempts to convert a skeptic."
+    },
+    {
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "author": "",
+      "published": "2026-12-24T13:00:00+00:00",
+      "category": "科技",
+      "summary": "The tech industry seems convinced that a “handover” is coming."
+    },
+    {
+      "title": "The Real Scandal of AI in Literary Fiction",
+      "link": "https://www.theatlantic.com/culture/2026/12/literary-fiction-ai-slop/689967/",
+      "author": "",
+      "published": "2026-12-24T12:35:00+00:00",
+      "category": "精选",
+      "summary": "If robot slop seems to have made it undetected into nearly 100 journals, does that not suggest that slop was already the standard?"
+    },
+    {
+      "title": "Christianity Is Becoming a Minority Religion",
+      "link": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/",
+      "author": "",
+      "published": "2026-12-24T12:00:00+00:00",
+      "category": "精选",
+      "summary": "That’s not necessarily a bad thing for the faith."
+    },
+    {
+      "title": "Trusting God Through the Fire",
+      "link": "https://www.theatlantic.com/ideas/2026/12/house-fire-faith-lessons/689888/",
+      "author": "",
+      "published": "2026-12-24T12:00:00+00:00",
+      "category": "精选",
+      "summary": "How our Christian faith saved my family in a trying year"
+    },
+    {
+      "title": "The 18 Best Podcasts of 2026",
+      "link": "https://www.theatlantic.com/culture/2026/12/the-best-podcasts-of-2026-onlyfantasy-paper-trail/689461/",
+      "author": "",
+      "published": "2026-12-24T12:00:00+00:00",
+      "category": "精选",
+      "summary": "Masterful storytelling, no camera required"
     },
     {
       "title": "A Counterproductive Attempt to Relieve Americans’ Debt",
@@ -70,10 +166,10 @@
     {
       "title": "Win the Ring With BetWorldwide (Restrictions Apply)",
       "link": "https://www.theatlantic.com/newsletters/2026/12/online-gambling-sportsbook-disclosures-satire/689949/",
-      "author": "",
+      "author": "Jay Katsir",
       "published": "2026-12-23T17:03:04+00:00",
-      "category": "精选",
-      "summary": "Trading is risky. 18+ only. Okay, 16+ sometimes."
+      "category": "全部",
+      "summary": "On your feet, sports fans! It’s time to get off the bench and step into your shot. With BetWorldwide, you’re always just one play away from bringing home the chip. And with $50 free at sign-up, you’re closer than ever to Gambling problem? Call 1-800-GAMBLETIME or visit gamblegamblecantstop.org. leading your own victory parade. When the odds are long, go deep and watch the underdog turn into your cash cow. Because there’s nothing sweeter than the sound of a game-winning heave going swish , except for the sound of Addiction is real. BetWorldwide stands with the Anti-Gambling Coalition, Wager on Jesus Ministries, and Children Outside the Pony Track to heal families affected by problem gambling. cash hitting your BetWorldwide account. Sign up now and receive one free parlay with promo code BIGRI$KBIGREWARD$ , but act fast, because If you’re worried about a loved one, we know which one it is. It’s your brother-in-law. He suddenly became a lot more talkative, and you wish you didn’t know why. Visit hesaidsomeprettyunsettlingthingswhileweweredrivingtomynephew’splay.org. every moment you wait is one less second to beat the buzzer. And it’s not just sports. BetWorldwide is proud to partner with VibeVig, the No. 1 prediction market for everything from politics to pop culture to how much breathable VibeVig app serves as an affiliate of VibeVig Exchange and Clearing Organization, regulated by the Belarus Ministry of Finance. Traders flagged for patterns of unsafe behavior will be auto-enrolled in Pause-Trading Alarms, which use AI voice technology to mimic your spouse whispering, “Please, you promised.” air is left. VibeVig is the only prediction brand guaranteed to be on every billboard that you have trouble explaining to your kids, and in every TV commercial that’s not for prescription meds—which you’ll never need, because you’re gonna live forever. And we’re pumped to Trading is risky. 100% loss can occur. 18+ only. Okay, 16+ sometimes. FAQs available at iacknowledgethatpredictionmarkets-arelegallydistinctfromgambling.gamblegamble.org. announce that VibeVig is now the Official Prediction App of the Golden Globes , CBS Sunday Morning , and the Federal Election Commission. Celebrate the integrity of our voting system when you sign up with promo VibeVig bears no responsibility for the implications of wagering on events that you are then incentivized to influence. Call 1-800-CURB-IMPULSE-NOW to hear a message about the importance of self-restraint. Press 0 to skip to Trading Desk. code FINANCIALDI$CLO$URE4RM . BetWorldwide and VibeVig are the preferred apps of all your favorite retired NFL stars and, somehow, many who are still playing. So forget the chump change and ask the million-dollar question: What economic cataclysm must lie ahead if even highly paid pro athletes, A-list comedians, and a recently acquitted world leader appear in Feeling stressed? Visit our Responsible Trading page to set Voluntary Opt-Outs. Although, if you really think about it, you might be opting out just seconds before your trade was about to hit. Really. Think about it. the teaser ad for our brand-new Win Win Win Guarantee™ rewards program? The first 50,000 Win Win Win Guarantee™ rewards program does not guarantee win or rewards. viewers will be eligible to enter our Cook Up™ Contest No entry fee required. Requires $35 entry credit. before January 1 to receive exclusive -ish access to VibeVig’s first-of-its-kind new category: Trades on Major Questions. Why is the world the way it is? Eighty percent believe, “It’s out of your control,” and 20 percent say, “You can do something to change it.” Is that easy money? One hundred percent say it’s time to find out. But you’ll never know if you stay on the sidelines. So get in the game today, and We are everywhere. We are water. We are earth. We are the shadow of your bereavement and the huntress of your joy. All that is and all that can ever be are subject to our domain. You are a visitor in our world, and you retain that which you believe to be your own only by our clemency. Void in ONT. tomorrow, you’ll be dancing Unable to sleep? Connect for free with a licensed therapist who softly reads real-time price updates for gold, crypto, copper, and Henry Hub natural gas at yo.checkyourtexts-yourbrotherinlawjustsentyouareferralcode-heknowsyou’llloveit-justtryitnow.now.now.now.recovery.gamble.org. alone in the end zone."
     },
     {
       "title": "The Atlantic ’s Favorite Images of the Year",
@@ -86,18 +182,18 @@
     {
       "title": "Cursed Child",
       "link": "https://www.theatlantic.com/culture/2026/12/harry-potter-fandom-controversy/689936/",
-      "author": "",
+      "author": "Shirley Li",
       "published": "2026-12-23T16:38:55+00:00",
-      "category": "精选",
-      "summary": "The Harry Potter franchise is inescapable, for better or worse."
+      "category": "全部",
+      "summary": "This summer, I got a glimpse of a friend’s tattoo I’d never seen before. She usually kept it covered up—it stretched along her right thigh—but we were at the beach, so the image of a cat sitting atop a map in front of a sign that read Privet Drive was on full display. I immediately understood its meaning as a reference to the first chapter of the first Harry Potter book; for me and millions of other children growing up in the late ’90s and 2000s, the novels were formative, imagination-expanding literature. They led to a lifetime of loving fantasy epics and coming-of-age sagas. But when my friend caught my eye, she sighed. “This,” she said, waving a hand over the ink, “let’s not talk about.” Fandom shouldn’t feel like such a burden. In its purest form, it means finding joy in engaging with a story—whether creatively, through fan fiction and art; socially, through discussions with fellow enthusiasts; or alone, absorbing plots, characters, themes. Plenty of Harry Potter fans still savor all things Potter ; the set tour outside London continues to draw big crowds , and the video game Hogwarts Legacy proved to be a runaway hit . But for some, maintaining a personal connection to the series is now harder. The insistence of the author, J. K. Rowling, on biological sex’s importance, and her belief that support for trans rights could endanger women—notably outlined in a June 2020 essay she posted on her website—has, for a portion of Potter devotees, tarnished their appreciation for her best-selling novels, which revolve around themes of empowerment for the vulnerable and misunderstood. Rowling has doubled down on her criticism and, at times, mockery of trans-rights activism, most recently in a follow-up essay published in October. The Potter franchise has, perhaps unsurprisingly, ignored the complications caused by Rowling’s rhetoric. If anything, the message remains that the Boy Who Lived is unambiguously loved. Every new piece of Potter media tends to draw debate over its faithfulness to the books—which can be intense to the point of being exhausting: Hogwarts Legacy faced complaints over its lack of the magical sport Quidditch on top of calls to boycott it over Rowling’s comments. The Black actor Paapa Essiedu received death threats from a contingent of readers after being cast as Severus Snape, described as “sallow” in the books, in the forthcoming HBO adaptation. And setting aside any political concerns associated with Rowling and her work, being an impassioned follower of a popular-to-the-point-of-being-basic franchise can be cringe—especially to those who didn’t grow up participating in the phenomenon. As The Wall Street Journal reported this month, some Millennial parents who love Potter have become “an embarrassment” to their grade-school-age children. The fan fiction, the merchandise collections, the movie marathons—continuing to participate in all of it can be off-putting even to kids who would otherwise be the books’ target demographic. [ Read: How Daniel Radcliffe outran Harry Potter ] Yet ignoring Harry and his fellow wizards is not so easy. With HBO’s television adaptation launching this week, the franchise has been the subject of an unbridled media blitz: A deluge of trailers and clips has been uploaded online, and the new cast has given interview after interview. Daily Hogwarts-inspired, Christmas-themed events—special giveaways at the brick-and-mortar Harry Potter store in New York City, a tree-lighting ceremony in Rome—have rolled out worldwide as part of the network’s “25 Days of Hogwarts” campaign. The soccer star Lionel Messi appeared in a Quidditch-centric commercial. An ad that Universal Orlando Resort released earlier this year for its Potter -inspired theme park, titled “ Super Fans ”—in which a young woman re-embraces her affection for the series after a few days of roller coasters and butterbeers—went newly viral in the weeks leading up to the show’s premiere. Harry Potter , the ad makes clear, laid the groundwork for many real-life friendships; to leave that passion behind would be to abandon those bonds. Taken together, these efforts come across not so much like a television show chasing eyeballs, but like a franchise reaching out directly to anyone on the fence about whether to indulge in another round of Pottermania. As if to ward off negative comparisons between the series and the films, the trailers pointedly incorporate elements from the books that the films never portrayed . Courting Messi hints that the series, unlike the movies and the recent video game, might eventually feature the full details of a Quidditch World Cup match, mascots and all. In these commercials, nostalgia for the blemish-free days of Potter fandom isn’t a hindrance to engaging with the franchise, but an asset . I’ll admit that I find this idea hard to resist. HBO has positioned the show as essential to Potter appreciation, honoring the films by hewing closely to their production design (if not their color palette), while adding the moments they missed. The show, which is set in the ’90s, reimagines real-world icons such as David Bowie, Dolly Parton, and Prince as secret wizards and witches, a peculiar development that nonetheless makes me curious about what else the remake includes. There is, in the relentless promotion and positive early reactions, a sense that the show is can’t-miss television because it’s the next step in upholding the original books’ legacy—that as a fan, supporting the update means ensuring a cringe-free future for Potterheads. [ Read: Harry Potter and the curse of continuation ] But for me, when it came to Harry Potter , fandom meant more than this kind of passive support. It meant summer afternoons spent poring over a single copy of the latest installment with my friend when the local bookstore ran out of stock, one of us saying “Ready?” to let the other know she wanted to turn the page. It meant long debates on bus rides to school about whether Prisoner of Azkaban was better than Chamber of Secrets and whether—yikes—Harry and Hermione should be a couple. It meant long days heading into New York City waiting to see if any of us could get close to the red carpet for the latest movie premiere at the Ziegfeld Theatre. For weeks, I’ve driven past seemingly endless billboards advertising the HBO series; even the recognizable water tower at the Warner Bros. studio lot in Burbank is wrapped in the four Hogwarts houses’ logos. When I see them, I’m reminded of my friend’s tattoo— this, let’s not talk about . After all, being a Potter fan has already involved so much beyond mere admiration: It’s fans who propelled the film series (including its spin-offs) to making $8 billion worldwide, who keep the theme parks running, and who turned Harry Potter and the Cursed Child into the Guinness World Record holder for Broadway’s highest-grossing play. Harry Potter began as a story that was easy to love, grew into a franchise that turned that love into a moneymaking machine, took a detour into becoming a political—and, for many, moral—quandary, and has now proved itself to be an unstoppable and overwhelming cultural force. Clearly, the boy wizard will never be out of the zeitgeist. But in many ways, that just means fans will always have a choice in whether to interact with him, and how. Take it from Harry himself: When he put on the Sorting Hat, he asked for what he wanted, not what it thought he needed."
     },
     {
       "title": "What Dune Has That Other Blockbusters Don’t",
       "link": "https://www.theatlantic.com/culture/2026/12/dune-part-three-love-story-paul-chani/689947/",
-      "author": "",
+      "author": "Emma Stefansky",
       "published": "2026-12-23T16:11:30+00:00",
-      "category": "精选",
-      "summary": "The third installment in Denis Villeneuve’s adaptation proves that grandeur doesn’t need to come at the cost of human emotion."
+      "category": "全部",
+      "summary": "This article contains spoilers for Dune: Part Three. Many Hollywood blockbusters could stand to be a little more romantic. The most recent Star Wars trilogy featured one chaste kiss. The humans in the Jurassic World movies spend more time getting chomped on than getting together. And nobody has time for fun amid the multiverse antics of the latest Marvel sequel, Avengers: Doomsday . The Dune trilogy, from the director Denis Villeneuve and adapted from Frank Herbert’s novels, is rife with similar action elements, but the films stand out by focusing on a love story: the star-crossed relationship between the powerful Paul Atreides (played by Timothée Chalamet) and his rebel paramour, Chani (Zendaya), who are brought together and torn apart by Paul’s ruthless pursuit of power. Dune: Part Three , which opened in theaters alongside Doomsday last Friday, finds the lovers in more than just a rough patch: They’re now on opposing sides of intergalactic catastrophe, as Paul’s holy war has sown violence and death across the stars; Chani, meanwhile, works with a resistance cell to end his reign once and for all. Years have passed since they last saw each other, and Paul is now married to another woman. Yet both Paul and his empress, Irulan (Florence Pugh), know that their partnership is solely political—they rarely interact, don’t live together, and have no children. Paul is still drawn to Chani, who gave birth to their twins in secret; the children are unaware that he is their father. In Dune: Part Two , Chani wore a blue scarf, which women of her tribe, the Fremen, don to show they’re in love—a slight invention for Villeneuve’s adaptation. She has since abandoned it in the desert, where Paul finds it; he now carries it with him like a totem. The gesture is small but meaningful: He is the all-powerful emperor of the known universe, quietly pining for the enemy. That something as intangible as love has such a hold on Paul runs counter to the ways of the world around him. The people of Dune live under extreme conditions, having eschewed digital technology to teach themselves to act with the precision of machines. They sharpen their minds and modify their bodies, in an effort to achieve total self-control. And yet, over and over again, this endeavor is futile in the face of simple desire; defying convention in the name of devotion has been foundational to this story from the start. For no one is this more true than Paul and Chani, who fall for each other despite universe-shaking ideological conflict. Paul knows (via premonition) that their attachment is doomed, but caring for Chani—by protecting her and their children from afar—remains his primary motivation, even if it means sacrificing others’ lives in the process. [ Read: The 10 best movies of 2026 ] Once the pair reunite during Part Three ’s tragic, action-packed climax, Paul’s love for Chani frees them both from an endless cycle of corruption—and liberates Chani’s desert world from oppression. Even when, at the last moment, an antagonist offers Paul a perfect clone of Chani who would adore him unconditionally, he rejects the look-alike forcefully: “Then you wouldn’t be Chani, and I wouldn’t be Paul Atreides.” The duo’s entanglement was always fueled by how they challenged each other: Paul had to immerse himself in the ways of the Fremen to earn their respect and, in doing so, gained Chani’s affection. As Paul’s power grew, Chani struggled to square her feelings for him with her sinking suspicion that he was headed down a dangerous path—which painfully proved to be correct. Watching the couple work through their heartbreak makes for high drama—as compelling as watching them tame unruly sandworms. This understanding of human sentiment as a powerful force makes the Dune films stand out from the rest of their big-budget competition—including Part Three ’s direct competitor, Avengers: Doomsday . Dune could have easily been another flashy space opera, light on any sort of human drama. But emphasizing Paul and Chani’s romance lends the film coherence without demanding that viewers be overly familiar with its universe. The story beats of “boy meets girl from a different world” (here, literally) are clear. Dune: Part Three still has plenty of flash; the sheer number of sandworms in the final action sequence is impressive. The choice to not allow the series’ complex, ill-fated romance to get lost amid breathtaking battle scenes and heady dialogue proves that there’s room for grounded emotional stakes in even the weirdest science-fiction stories. Love is the Dune trilogy’s secret spice."
     },
     {
       "title": "The State That DOGE’d Itself",
@@ -118,18 +214,18 @@
     {
       "title": "Trading Cards Are Gambling’s Next Frontier",
       "link": "https://www.theatlantic.com/newsletters/2026/12/pokemon-cards-digital-rips-gambling/689940/",
-      "author": "",
+      "author": "Will Gottsegen",
       "published": "2026-12-23T13:00:00+00:00",
-      "category": "精选",
-      "summary": "A nostalgic hobby gets gamified."
+      "category": "全部",
+      "summary": "This is an edition of Over/Under, a newsletter on the latest in prediction markets, gambling, and the evolution of everyday risk. Sign up here. The fun of trading cards has always been at least in part about the cards . Maybe you tore into a few packs as a kid. Recall the crinkly foil envelope, the pliable paperboard inside—whether you pulled a Mickey Mantle or a Jigglypuff, these were prizes to feel, hold, and tangibly own. These days, the cards aren’t always physical. A digital rip refers to the newly popular experience of opening packs of cards online. On apps such as Rips by Triumph, Underdog, and PrizePicks, “rippers” drag their finger across their phone and watch as shiny new packs unwrap themselves on-screen. Contained within the simulated foil are Pokémon cards, sports cards, cards from popular manga series—the same things that people trade in the real world. Each card comes with a monetary value attached, sometimes more than the cost of opening a pack, but often less. Bank of America estimates that ripping apps, which collectively had around 50,000 weekly active users a year ago, now have more than 1.7 million. Rips by Triumph, the market leader, advertises at the top of its homepage that digital rips are a way to “collect what you love.” Companies promise that every card a user pulls online has a physical counterpart in storage somewhere—a promise they are under no obligation to prove—and that players can have any or all of the cards they win shipped to them. But none of this is really about the cards. The veneer of collection—the idea that what you’re doing when you open a virtual pack isn’t all that different from buying a physical pack—is only the hook, a cynical re-skin of a cherished hobby. The rest feels a lot like gambling. Rips operators have mostly rejected the idea that they’re offering gambling products, because users can redeem their virtual cards for physical ones. The argument is that rips are essentially a form of e-commerce. But consider the process itself: When you unwrap a pack on Rips by Triumph, the cards whirl on-screen in slot-machine fashion, flashing silver, red, green, purple. Your phone vibrates as digital fireworks explode. Typically you’re buying a single card—but sometimes two cards will slide out of a single pack, apparently doubling your chances of unwrapping something rare. People “don’t need a lot of education to understand how it works,” Chris Grove, a partner emeritus at the research firm Eilers & Krejcik Gaming, told me. “They don’t need a lot of convincing to give it a try. And once they give it a try, the mechanics of opening a pack and seeing the cards you get inside—those are pretty proven mechanics for driving repeat use.” Today’s internet offers endless avenues for financial speculation; it can be difficult to distinguish between gambling qua gambling and what you might call “gamified collecting.” Trading cards have long had a financial component, and speculators have been hunting rare (and remunerative) cards for decades. But it’s these apps’ signature innovation—the instant buyback — that pushes digital rips solidly into casino territory. The idea is simple: Whenever a user unwraps a card and decides not to keep it, the app will happily take it right back off their hands, typically at a discount. No need to find another buyer. Just rip a pack, sell a card, and then watch as most of its value flows seamlessly back into your account. Cash turns into cards, cards turn back into cash, and with every conversion, the companies suck up a little bit more of players’ money. Operators don’t typically make their buyback rates public, but Phygitals, a firm that supports Fanatics’ and other companies’ rips products, revealed yesterday in a now-deleted social-media post that it has facilitated more than 250 million rips so far this year. About 1.2 million of those cards were not sold back, the post said, which suggests that the other 99.5 percent were recycled into the system. (I requested comment from the firm before the post was deleted, but didn’t get a response.) “There’s a random outcome associated with it, there is a prize of value, and there’s an opportunity for you to instantly cash out,” Rob Pizzola, the CEO of the Hammer Betting Network, a media company, told me. “I think it’s pretty much the equivalent of a slot machine.” And Isaac Rose-Berman, a fellow at the American Institute for Boys and Men, explained that because operators profit off almost every spin, rips with instant buybacks are a “dream business.” A few weeks ago, The Atlantic spotted me $50 to try my luck with a few packs. I opened 31—all Pokémon—in about five minutes and immediately sold back every card but one. Balance remaining: 97 cents. At this point, I noticed I’d been granted a “loyalty reward” in the form of a complimentary dollar, which was good news, considering I needed at least a buck to open the cheapest available pack. I ripped it and pulled Poké Ball #125—not even an actual Pokémon, and worth only 20 cents. I sold it to bring myself back to $1.17. Ripping one last time got me a Gliscor, a depressingly common batlike Pokémon with a toothy, mocking smile. It was worth half of what the Poké Ball was. Some of the rippers I’ve spoken with claim to have a better track record. Last month, Stephen Anderson, an engineer at an Oahu hospital, told me that after spending $8,000 or so on rips, he’s up overall. “I was in a meeting today at work,” he said, “and the meeting got kind of boring, so I was like, L et me just open a pack and see what happens . And then I started making money. And then before the meeting ended—I think I was there for about an hour—I made $330 within that hour. And I was like, O h, let me go buy some groceries today .” Adam Biers, a cybersecurity analyst for an accounting firm, told me that he’s up too, after ripping packs for about six months—but that his success depends on his ability to control his “addictive personality.” Once he pulls a “grail,” or particularly coveted card, he puts his phone down. Sometimes he opts to have a rare one shipped to him rather than pour its value back into the app. Yet he keeps returning, and he now sees the trading-card component as a secondary part of the experience. “It kind of degraded to a gambling obsession, honestly,” he said. “And it’s worked out well so far, but I don’t really use it for cards so much as just to see if I can make any money here and there.” Ripping looks poised to spread even further. Coinbase, the publicly traded crypto exchange, unveiled a rips platform of its own last week. Fanatics, Gamestop, Crypto.com, and the NFT marketplace OpenSea have all already launched similar products. FanDuel, a leader in sports betting, is reportedly considering doing the same. And although they’re not (yet!) getting into gambling, both Spotify and Strava referenced the visual language of rips in their 2026 year-end roundups. The potential audience is huge, too. Many of these apps are available to anyone over 18, and some are accessible in states where gambling is banned. Plus, regulators preoccupied with prediction markets and sports betting have largely disregarded ripping, which Pizzola said exists in a legal loophole. The sector might get harder to ignore as these products’ links to gambling grow more brazen. This month, Underdog started repackaging the card-pulling experience as casino games with names such as Pack Jack and Rips Roulette. “At some point or another, this is going to be argued in court,” Pizzola said, “especially if it starts hurting the younger demographic as well, which is, I think, very likely.” Indeed, physical trading cards are often marketed toward kids, but people of all ages still love them; spending on unwrapped, individual cards this year exceeded $4.5 billion. The familiarity of opening a pack of cards might inspire someone to give digital rips a try, but if they’re anything like the rippers I spoke with, the gambling mechanics will be what keep them coming back. Or maybe ripping really is about the cards, and all I needed to fully understand the tactile relationship was to hold one of my prizes in my own two hands. So, despite the urge to liquidate the one card I’d held on to during my spree (Dipplin #170, buyback value $11.20) and rip a couple more packs, I requested that the card be delivered to me. Dipplin looks like a candied apple with a snake peeking out from where the stem should be; I could picture it tucked among my other desk tchotchkes. All I needed was a little more cash—one last deposit—to cover the $6.44 in shipping. Possible Futures In every edition, I’ll share my thoughts on a few news stories I’m watching. The state of California is suing DraftKings for allegedly running an illegal sportsbook. Sports gambling is banned in the state, and lately, Attorney General Rob Bonta has been on a tear: He just sued Kalshi over similar allegations. (Kalshi has faced comparable lawsuits in other states and is looking to prove that its “event contracts” on sports-related outcomes are distinct from conventional sports gambling.) As part of New York State’s case against Kalshi, the company agreed earlier this month to restrict sports bets in the state to customers over the age of 21. By default, the app allows anyone 18 or older to place bets. A report from the New York City Council recently found that accounts in the 18-to-20-year-old range represented one-tenth of all Kalshi accounts in NYC—but one-sixth of all collective losses. On Monday, the House of Representatives passed the Death Bets Act, which would bar prediction markets from letting users wager on wars, terrorist attacks, assassinations, and other events connected to human death. It has already passed the Senate, but still needs the president’s signature. Although the bill certainly seems like commonsense legislation, some commentators are warning that it could actually give the prediction-market firms more ammunition in their legal battle with the states."
     },
     {
       "title": "The Coolest New Museum Building in America",
       "link": "https://www.theatlantic.com/culture/2026/12/lacma-redesign-david-geffen-galleries-review/689839/",
-      "author": "",
+      "author": "Sebastian Smee",
       "published": "2026-12-23T12:30:00+00:00",
-      "category": "精选",
-      "summary": "A $724 million upgrade to a Los Angeles institution this year makes the case for serendipity."
+      "category": "全部",
+      "summary": "Art suffers from an expertise problem. People who might love it—who do love it—are often discouraged by those who, armed with expertise, act as gatekeepers. Art, for these authorities, is less a matter of surprise and curiosity than one of credentials. They may have spent years pointing out everything wrong with the status quo, but when a museum, such as the Los Angeles County Museum of Art, tries something new, they immediately take umbrage. What they are afraid of, most often, is losing their authority, which they have built up over decades of museum-going and reading, learning dates and schools of art, and generally arranging the right words in the right order. But all of that is exactly what art shouldn’t be. “Art doesn’t lie down in the beds that are made for it,” as the painter and sculptor Jean Dubuffet said. “Its best moments are when it forgets its name.” Don’t get me wrong: Art education is good. Scholarship is vital. But art is an experiment, not a value proposition. And before it is something to understand or explain, it is something to experience. What can museums do to reflect this? The $724 million upgrade to LACMA is one attempt at an answer. No museum building in recent decades has been more controversial than its new David Geffen Galleries, which opened to the public this past spring—17 years after the Swiss architect Peter Zumthor was hired, and six years after site work began. It has now been accessible to museumgoers for more than half a year. The glamour of the opening festivities has evaporated; the Hollywood posse has retreated. The reviews have rolled in, like boiling surf, and duly rolled out again, and the art lovers of Los Angeles County have retaken possession of their museum. It’s an ideal time to go, in other words, and see with clear eyes what now seems incontrovertible: LACMA’s new home for its permanent collection is the most elegant—and the coolest—new museum edifice in America since Frank Lloyd Wright’s Guggenheim, in 1959, and Louis Kahn’s Kimbell Art Museum, in 1972. More important, the hang is the most engaging and intelligent installation of an art collection I’ve seen in decades. [ Read: Can you see what holds this painting together? ] Constructed with architectural concrete and glass, with accents of bronze and brass, the Zumthor building swells and tapers like a teardrop—or a sculpture by Jean Arp—as it sweeps laconically over the four lanes of Wilshire Boulevard. The new galleries embrace the horizontality of the city even as they elevate visitors nearly 30 feet above street level, providing a kind of floating platform that shades the plaza-like space beneath. The curving contours of glass are sheathed internally by gorgeous, sputter-plated chrome curtains (made to order by the pioneering Japanese textile designer Reiko Sudō, the subject of a show in LACMA’s nearby Resnick Pavilion), moderating L.A.’s natural light and protecting sensitive works from damage. Compare the Geffen Galleries with the nearby Getty Museum—beautiful but boxy and fortresslike on its magnificent hilltop—or with the wonderful new Lucas Museum of Narrative Art, which strives a little too hard to dazzle, and Zumthor’s building feels understated and transparent, like a good piece of mid-century-modern design. Inside, the curators have done something genuinely fresh. They’ve invented smart, audacious displays that feel true to the promiscuity of influence and to art’s spirit of experiment. The result is an aliveness and a surprise that I haven’t previously felt in a big-city museum. There are many interior galleries with traditional, rectilinear walls, but what you notice as you enter is the natural light, the elevation, and the extraordinary feeling of openness. There is no predetermined pathway through the collection. It’s all installed on one level and arranged by theme, disregarding chronology. Iwan Baan / LACMA Southeast view from the David Geffen Galleries with The Bateman Mercury (second-century copy of a Greek original from the fourth century B.C.E.) You may feel briefly disoriented. But don’t worry. Let it pass. You will be okay. Disoriented is not an inherently bad state. (If you don’t care where you are, you’re not lost.) What you might also feel—what I felt—is free: to find your own way, to have your own experience with art. Pretty soon, you may notice the absence of didactic labels. The curators have provided, as per convention, captions for individual works: the artist’s name (or culture, if the name is unknown), birthplace, and dates; the work’s title, date, and medium; and some accession information. Each thematic grouping also has an explanatory wall text. Folks, that’s already a lot of written information. Arguably, it’s enough—especially given the ease with which LACMA’s website, and the internet generally, can provide more. The curators are trying to avoid a phenomenon observable to anyone who has visited an art museum of late: Wall labels overwhelm the experience of looking and feeling . I’ve seen viewers stand before a painting by Mark Rothko, for instance, or an exquisite Japanese folding screen, and instead of absorbing the visual intensity the artist worked so hard to generate, they lean in, by force of habit, to try to make sense of a curator’s dreary text. In this way, pleasure becomes punishment. Museums as different as the Isabella Stewart Gardner Museum, Glenstone, and the aforementioned Lucas Museum have all weaned art lovers off wall texts. LACMA’s decision is neither radical nor rude. What it does is return people’s attention to the art. Shifts in technology permit different solutions to the problem of how to reinvest museum-going with wonder without depriving viewers of the chance to learn, interpret, and analyze. (People can take photos and look things up.) But the dominance of technology in our lives also pushes thoughtful museums toward a particular solution: less text, less reading. That’s because, more and more, people go to museums precisely to get away from disembodied, digital, text-heavy experiences. They want real objects made from real materials in real spaces. They want beauty and emotion. [ Read: The art lover’s dilemma ] If, like LACMA, you have a collection of more than 150,000 objects from all around the world, you have to make tough decisions. How do you break down tired old hierarchies that over-determine people’s idea of “importance”? How do you get neglected or fragile artworks out of storage? How do you make people as excited about Islamic calligraphy, Asian textiles, South American ceramics, and British decorative arts as they have been taught to feel about the “prestige” art forms, painting and sculpture? LACMA’s answer: Get it all out! Mix it up! But do it sensitively, intelligently. Don’t just make a mess. Careful attention to lighting has permitted installations that combine fragile textiles, photographs, costumes, and works on paper with ceramics, paintings, sculpture, and furniture. Asian art is displayed in proximity to Egyptian, Greek, and Roman art. European paintings interact with Islamic art. Contemporary pieces share space with ancient ones. This all-stops-out approach, which required close cooperation among different museum departments, could easily amount to chaos, but it doesn’t. The results are intelligent, well judged, and fresh. The preponderance of textiles alone is astonishing. (And good Lord, they’re all so beautiful!) Discrete installations form sequences that disregard chronology but maintain meaningful connections. A display of sculptures and vessels with cosmological motifs from the ancient Americas, for instance, leads to another showing remarkable works by silver designers from 20th-century Peru and Mexico who were directly inspired by Mesoamerican art. Sequences like this encourage what the psychoanalyst Marion Milner called “wide attention”—an open and receptive state of mind—as opposed to “narrow attention,” which is more focused and purposeful. You let go, that’s to say, of the habit of scanning for recognized masterpieces—trophy works that people photograph and post to social media to prove they were there—and notice objects you might previously have ignored. Affinities among different works become more apparent. Serendipity reigns. The scope of LACMA’s collection is global and spans roughly 6,000 years. The arrangement in the Geffen Galleries is a reminder that, just as standards of physical beauty have changed, different cultures have valued different art forms over the centuries. Even in Europe, painting and sculpture have been the most prestigious of the fine arts for only a relatively brief window. During the lives of Michelangelo, Raphael, and Leonardo, for instance, tapestries were more expensive than paintings. In the modern era, the Arts and Crafts movement in Britain, the Secession in Austria, De Stijl in the Netherlands, and the Bauhaus in Germany all tried to recast the relationship among the different branches of art in ways that echoed the Middle Ages, when making things was integrated into spirituality and communal life. The curators at LACMA, looking hard at their collection, have tried to be true to this ethos, and to value craft, beauty, meaning, and context apart from spurious hierarchies imported from today’s art market. Museum Associates / LACMA A presentation in the David Geffen Galleries that reveals aesthetic continuities between African and Black American textiles The Geffen Galleries would have reflected their global ambitions more convincingly if they hadn’t almost entirely neglected a whole continent—Australia—and its 65,000 years of cultural history. (I was born and raised on that continent, so I’m biased, but it’s a dismaying omission.) Still, to the museum’s great credit, the curators have first embraced their city, in all of its aspects—including the natural environment (the after-tremors of an earthquake shook the galleries during my visit) and such subjects as Chicano political protest and California car culture. Asian art is also everywhere in these galleries. Many American museums have stellar collections of Asian art. (The continent, let’s not forget, is home to more than half of the world’s population.) Boston’s Museum of Fine Arts has one of the richest and deepest, but the gallery displays of Asian art are pitifully small, and most of it languishes in storage. LACMA has an abundance of it on view: batik sarongs from Java; a painting of a pomegranate from Song-dynasty China; Goryeo and Joseon ceramics from Korea; folding screens, kimonos, and netsuke from Japan; temple sculptures and court paintings from India. One remarkable section gives us a sense of how production, trade, fashion, and art all intersect. It is devoted to the trade in shawls, originally from the Kashmir Valley, made from pashm fibers—ultrafine under-down hair brushed from wild Himalayan mountain goats. A beautiful chandar , or moon shawl, from Kashmir is displayed near fashionable cashmere dresses designed for Europe, a portrait of a revolutionary-era Frenchwoman with a shawl draped over her lap, and a John Singer Sargent watercolor titled Rose-Marie Ormond Reading in a Cashmere Shawl . Eclectic assemblies of works in different media like this are not the rule. They’ve been mixed in with more homogeneous displays of, for instance, 19th-century French painting, 17th-century Dutch paintings, or photography. (LACMA’s 20th-century works are beautifully installed on level three of the preexisting Broad Contemporary Art Museum building across the plaza.) All the photographers whose works were selected for one gallery are connected by a quirk of biography: They were all trained in piano. The display invites us to think about how a musical sensibility responsive to rhythm, tone, and composition may have fed into a specifically photographic visual intelligence. Brilliant! Standing in another, north-facing gallery, among works by Roni Horn, Veronika Kellndorfer, and Uta Barth, each one uncannily receptive to the California light from outside, I noticed my breathing slow down. I had the sensation of a zipper sliding silently up through my body and brain, drawing everything effortlessly together. In one exceptional interior gallery, works representing, or made for, America’s wealthiest citizens during the Gilded Age hang beside images of the poorer, laboring classes. Refined, bravura works by Sargent, Lilla Cabot Perry, and Louis Comfort Tiffany are sprinkled among busy, demotic paintings by George Bellows and Robert Henri and photographs by James Van Der Zee and Lewis Hine. This smart way to bring class and wealth disparity into the conversation works because it leads with the art, all of which is first-rate. For the inaugural hang (the intention, over time, is to keep reinventing), the curators have jettisoned stale taxonomies rooted in 19th-century Europe. Flipping the script, they have focused on water—specifically, four bodies of water: the Pacific, Indian, and Atlantic Oceans, and the Mediterranean Sea. Potentially annoying, this framing proves fruitful. You needn’t think about it if you don’t want—it’s just a loose thematic armature. But art history is subtly transformed when seen through the lens of oceans rather than land masses or national schools. The seas, after all, have made exchange and influence possible. Oceans can make national borders redundant—especially now, when man-made climate change is scrambling weather patterns, causing thermal expansion of the ocean, and pummeling the California coast. Artists think freshly. Isn’t that true? The team at LACMA has honored this with its own fresh thinking. The result is not a paradigm other museums need to follow. There’s no single recipe. Each art museum should find its own way. But what LACMA has come up with is deeply intentional and rigorous (every object has been placed where it is for a reason) and, at the same time, experimental, provocative, and delightful. I can’t wait to go back."
     },
     {
       "title": "How to Make Free Health Care Make Sense",
@@ -1914,102 +2010,6 @@
       "published": "2026-12-03T20:57:00+00:00",
       "category": "科技",
       "summary": "An embarrassing day for the Nvidia CEO"
-    },
-    {
-      "title": "America’s Other Christmas Tradition",
-      "link": "https://www.theatlantic.com/culture/2026/12/american-jews-chinese-food-christmas/689645/",
-      "author": "",
-      "published": "2026-12-03T18:39:59+00:00",
-      "category": "全部",
-      "summary": "More than half of Jews who don’t celebrate Christmas spend the holiday eating Chinese food."
-    },
-    {
-      "title": "You, Too, Can Invest Like Warren Buffett",
-      "link": "https://www.theatlantic.com/ideas/2026/12/investing-warren-buffett-berkshire-hathaway/689647/",
-      "author": "",
-      "published": "2026-12-03T17:47:00+00:00",
-      "category": "全部",
-      "summary": "Dismissing his success as luck overlooks the profundity of his choices."
-    },
-    {
-      "title": "The True Movie Event of the Season",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/mike-leigh-tender-loving-care-video-village/689651/",
-      "author": "",
-      "published": "2026-12-03T17:27:22+00:00",
-      "category": "精选",
-      "summary": "Mike Leigh’s theatrical approach yields unexpected examinations of our most intimate connections."
-    },
-    {
-      "title": "So Long to the Last Quiet Billionaire",
-      "link": "https://www.theatlantic.com/ideas/2026/12/warren-buffet-othmer-reflection/689649/",
-      "author": "",
-      "published": "2026-12-03T15:41:00+00:00",
-      "category": "精选",
-      "summary": "Warren Buffett was a remnant of a world where people could get rich by investing, saving, and sacrificing."
-    },
-    {
-      "title": "A Bright View of Saturn",
-      "link": "https://www.theatlantic.com/photography/2026/12/day-3-2026-space-telescope-advent-calendar-bright-view-saturn/689626/",
-      "author": "",
-      "published": "2026-12-03T15:38:28+00:00",
-      "category": "精选",
-      "summary": "Day 3 of the 2026 Space Telescope Advent Calendar"
-    },
-    {
-      "title": "Imagine If Aaron Rodgers Were Your Co-Worker",
-      "link": "https://www.theatlantic.com/culture/2026/12/aaron-rodgers-mike-mccarthy/689648/",
-      "author": "",
-      "published": "2026-12-03T15:00:00+00:00",
-      "category": "精选",
-      "summary": "In publicly criticizing the Pittsburgh Steelers’ head coach, the once-great quarterback exposed himself as an office backstabber."
-    },
-    {
-      "title": "The Atlantic 10",
-      "link": "https://www.theatlantic.com/books/2026/12/best-books-2026-emma-cline-marlon-james/689457/",
-      "author": "",
-      "published": "2026-12-03T12:00:00+00:00",
-      "category": "精选",
-      "summary": "The books from 2026 that made us think the most"
-    },
-    {
-      "title": "The End of the Netanyahu Era?",
-      "link": "https://www.theatlantic.com/podcasts/2026/12/israel-government-netanyahu-eisenkot/689636/",
-      "author": "",
-      "published": "2026-12-03T11:00:00+00:00",
-      "category": "精选",
-      "summary": "A new government could be taking shape in Israel without its longtime leader."
-    },
-    {
-      "title": "Humanity Has Reached Its Upper Bound in Math",
-      "link": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
-      "author": "",
-      "published": "2026-12-03T11:00:00+00:00",
-      "category": "精选",
-      "summary": "The subject is for machines now."
-    },
-    {
-      "title": "Abdul El-Sayed’s Trump Approach Is a Rorschach Test",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/el-sayed-trump-democrats-test/689638/",
-      "author": "",
-      "published": "2026-12-02T23:31:00+00:00",
-      "category": "精选",
-      "summary": "But it’s not one that falls along clean ideological lines."
-    },
-    {
-      "title": "The Global Reverberations of Jensen Huang’s Mistakes",
-      "link": "https://www.theatlantic.com/technology/2026/12/china-us-ai-divorce/689623/",
-      "author": "",
-      "published": "2026-12-02T19:08:50+00:00",
-      "category": "科技",
-      "summary": "Silicon Valley’s relationship with China has been unraveling for years. Now it’s finally severed."
-    },
-    {
-      "title": "How Trump Got So Rich, So Fast",
-      "link": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-dan-alexander-trump-wealth/689621/",
-      "author": "",
-      "published": "2026-12-02T18:00:00+00:00",
-      "category": "精选",
-      "summary": "Dan Alexander on how the president, his family, and his friends are profiting during Trump’s presidency"
     }
   ]
 }
